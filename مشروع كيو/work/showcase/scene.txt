@@ -1,0 +1,95 @@
+  // Injected in the recording page only. Sample the website's own animation with a fixed clock.
+  if(!stage.gpu)throw Error("WebGL is required")
+  stage.resize(state.w,state.h,devicePixelRatio)
+  const css=document.createElement('style')
+  css.textContent=`
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .mouse:before{transform:translateY(var(--wheel,0px))}
+    #preview{position:fixed;inset:0;display:grid;place-items:center;background:#001c29ae;z-index:90}
+    #player{width:600px;height:600px;background:radial-gradient(#fff,#cff6fa 70%,#a6ebf1);border-radius:24px;overflow:hidden;position:relative;box-shadow:0 20px 80px #00232b55}
+    #filmstage{position:absolute;inset:0}
+    #player .close{z-index:2}
+    #progressline{position:absolute;left:32px;right:32px;bottom:24px;background:#00263220;height:4px;border-radius:8px;overflow:hidden}
+    #progressline b{display:block;height:100%;background:#00798d;transform-origin:left}
+    .switch{position:relative;isolation:isolate}
+    .switch::before{position:absolute;content:"";inset:5px auto 5px 5px;border-radius:40px;background:#003f51;z-index:-1;transform:translateX(var(--x));width:var(--w)}
+    .switch button{background:none!important}
+  `
+  document.head.append(css)
+  const preview=document.createElement('div')
+  preview.id='preview'
+  preview.innerHTML='<div id="player"><div id="filmstage"></div><div id="progressline"><b></b></div></div>'
+  document.body.append(preview)
+  $('#player').append($('.close').cloneNode(true))
+  const movie=makeStage($('#filmstage'),images,true)
+  movie.resize(600,600,devicePixelRatio)
+  const reel=makeWorld(movie,$('#filmstage'))
+  const waitAssets=[$('header img'),$('.download img')].map(im=>im.decode())
+  await Promise.all(waitAssets)
+  sync(0)
+  await document.fonts.ready
+  const controls=['#watch','#player .close','.switch button:last-child','#split','#ask']
+  const targets=controls.map((s,i)=>{
+    sync([0,0,2.65,3.85,5.18][i])
+    const {left,top,width,height}=$(s).getBoundingClientRect()
+    return [left+width*[.72,.5,.36,.74,.83][i],top+height*[.54,.47,.55,.58,.59][i]+72]
+  })
+  const widths=tabs.map(b=>b.getBoundingClientRect().width)
+  window.aim=targets
+  const out=(t,a,b)=>1-(1-clamp((t-a)/(b-a)))**3
+  const moves=[
+    [8.00,.36,.79],[8.26,.34,.77],[8.65,.30,.82],[9.05,.25,.79],[9.49,.15,.88],
+    [11.16,.29,.79],[11.43,.39,.82],[11.72,.33,.86],[12.12,.26,.94],
+    [15.58,.34,.80],[15.89,.33,.85],[16.14,.31,.88],[16.62,.20,.85],
+    [19.97,.29,.87],[20.21,.37,.78],[20.48,.41,.87],[20.90,.26,.89],
+    [24.38,.37,.85],[24.68,.33,.80],[24.93,.34,.86],[25.28,.25,.88],[25.51,.13,.88]
+  ]
+  window.shoot=(t,x,y,clicks)=>{
+    const p=Math.min(end,moves.reduce((v,[a,d,h])=>v+d*ease(a,a+h,t),0))
+    state.t=t-2.8
+    state.px=x/768-1
+    state.py=(y-72)/396-1
+    state.tab=ease(14.30,14.71,t)
+    state.ask=ease(22.53,23.28,t)
+    const m=clamp((t-18.68)/.86)-1
+    state.split=1-ease(18.34,18.68,t)+(1+2.9*m**3+1.9*m**2)
+    sync(p)
+    const sw=$('.switch')
+    sw.style.setProperty('--x',(1-state.tab)*widths[1]+'px')
+    sw.style.setProperty('--w',widths[0]+(widths[1]-widths[0])*state.tab+'px')
+    tabs.forEach((b,i)=>{
+      const weight=i?state.tab:1-state.tab
+      b.style.color='color-mix(in srgb,white '+(100*weight)+'%, #003f51)'
+      b.setAttribute('aria-pressed',weight>=.5)
+    })
+    numbers.forEach((num,i)=>num.style.transform='translateX('+(1-state.split)*(i?-105:105)+'%)')
+    const answer=t>=22.66
+    $('.assistant small').textContent=answer?'اقتراح توضيحي • دجاج، أرز، طماطم وبهارات':'تجربة توضيحية للمساعد الذكي'
+    $('#ask').firstChild.textContent=answer?'جرّب مرّة ثانية ':'أبي أسوي كبسة دجاج '
+    $('.mouse').style.setProperty('--wheel',2.5+2.5*Math.sin(t*3.8)+'px')
+    const start=out(t,3.05,4.07)
+    $('#scene').style.transform='scale('+(1+.097*(1-start))+')'
+    all('h1 span').forEach((el,i)=>{
+      const f=out(t,3.16+.105*i,3.98+.105*i)
+      el.style.transform='translateY('+(1-f)*35+'px)'
+      el.style.opacity=f
+    })
+    const open=windowed(t,5.14,5.48,7.35,7.66)
+    preview.style.display=open>0?'grid':'none'
+    preview.style.opacity=open
+    $('#player').style.transform='translateY('+(1-open)*21+'px) scale('+(.87+.13*open)+')'
+    if(open){
+      reel({...state,px:0,py:0,p:1.4,w:600,h:600,film:.16+(t-5.14)/2.85})
+      $('#progressline b').style.transform='scaleX('+clamp((t-5.14)/5)+')'
+    }
+    controls.forEach((sel,i)=>{
+      const el=$(sel),a=clicks[i],h=windowed(t,a-.32,a-.13,a+.21,a+.5)
+      const press=windowed(t,a-.08,a+.01,a+.01,a+.23)
+      el.style.transform='translateY('+(-3*h)+'px) scale('+(1+h*.043-press*.096)+')'
+      if(i!==1&&i!==2)el.style.backgroundColor='color-mix(in srgb,#006479 '+h*100+'%,#008da1)'
+    })
+    paint(state)
+    return p
+  }
+  return
+

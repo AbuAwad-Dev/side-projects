@@ -1,0 +1,14 @@
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# Installed dependencies and generated output
+node_modules/
+dist/

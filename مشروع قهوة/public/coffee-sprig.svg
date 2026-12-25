@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 520 520" fill="none" stroke="#f7ce91" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <g id="leaf">
+ <path stroke-width="2" d="M0 0C4-13 19-36 46-39S82-61 119-55S193-25 232-29C206-12 203-1 178 9S149 36 125 35S83 53 49 37Q12 22 0 0Z"/>
+ <path stroke-width="2.2" d="M-28 4C44-10 100 7 153-10Q182-21 225-27"/>
+ <path d="M11-3Q29-11 43-36M19-4C37-9 59-29 72-45M40-4C70-5 89-44 100-51M75-4Q93-5 128-50M100-5C124-9 134-33 151-42M128-8Q152-14 172-35M162-14L190-30M9-2Q28 3 44 31M27-3C53-1 67 29 78 38M56-3C77 1 101 33 110 34M84-3Q106-1 137 29M108-6Q135-4 159 16M141-8Q160-7 178 5M165-15Q190-15 198-9"/>
+ <path stroke-width=".8" d="M31-12L28-26M41-19L41-32M52-22L53-35M67-28L72-40M83-29L87-43M97-22L109-45M110-24L119-45M132-18L141-34M48 10L58 33M62 13L74 31M74 7L92 33M93 10L104 29M110 6L127 24M123 2L142 16M139-1L152 9M163-5L174 3"/>
+ </g>
+ <g id="fruit" stroke-width="1.8">
+ <path d="M0 0C9-20 40-27 49-7S29 24 14 18Q-1 15 0 0Z"/>
+ <path d="M46-7q-7-5-7 4l7 1-3-6M4 6Q15 18 34 11M3 2Q12 13 28 11M5-3Q10 5 20 7M12-9Q24-16 32-14M19-10L25-12"/>
+ </g>
+</defs>
+<path stroke-width="4" d="M538 5Q470 92 366 145T236 281Q206 342 117 391"/>
+<path stroke-width="1.5" d="M532 4Q465 89 362 140T230 278Q200 342 115 387"/>
+<use xlink:href="#leaf" transform="translate(420 87) rotate(196) scale(1.14)"/>
+<use xlink:href="#leaf" transform="translate(329 143) rotate(182) scale(1.21)"/>
+<use xlink:href="#leaf" transform="translate(371 174) rotate(64) scale(1.25)"/>
+<use xlink:href="#leaf" transform="translate(220 241) rotate(171) scale(.87)"/>
+<use xlink:href="#leaf" transform="translate(262 303) rotate(71) scale(.92)"/>
+<use xlink:href="#leaf" transform="translate(132 366) rotate(199) scale(.59)"/>
+<use xlink:href="#leaf" transform="translate(91 400) rotate(143) scale(.7)"/>
+<use xlink:href="#fruit" transform="translate(390 139) rotate(-19)"/>
+<use xlink:href="#fruit" transform="translate(418 156) rotate(19)"/>
+<use xlink:href="#fruit" transform="translate(431 127) rotate(-15) scale(.9)"/>
+<use xlink:href="#fruit" transform="translate(322 182) rotate(105)"/>
+<use xlink:href="#fruit" transform="translate(338 181) rotate(54) scale(.83)"/>
+<use xlink:href="#fruit" transform="translate(339 235) rotate(68) scale(.86)"/>
+<use xlink:href="#fruit" transform="translate(221 290) rotate(173) scale(.83)"/>
+<use xlink:href="#fruit" transform="translate(204 313) rotate(166) scale(.76)"/>
+<use xlink:href="#fruit" transform="translate(166 277) rotate(173) scale(.8)"/>
+<use xlink:href="#fruit" transform="translate(201 341) rotate(65) scale(.82)"/>
+<use xlink:href="#fruit" transform="translate(177 362) rotate(89) scale(.86)"/>
+</svg>

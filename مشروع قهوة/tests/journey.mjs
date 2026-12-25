@@ -1,0 +1,92 @@
+import {chromium} from 'playwright'
+import assert from 'node:assert/strict'
+import sharp from 'sharp'
+import {mkdirSync} from 'node:fs'
+const browser=await chromium.launch({channel:'chrome'})
+const base=process.env.BASE||'http://127.0.0.1:4174'
+const errors=[]
+mkdirSync('.checks',{recursive:true})
+async function check(width,height,mode){
+ const mobile=width<900
+ const p=await browser.newPage({viewport:{width,height},isMobile:mobile,hasTouch:mobile,reducedMotion:mode==='still'?'reduce':'no-preference'})
+ p.setDefaultTimeout(6000)
+ p.on('pageerror',e=>errors.push(e.message))
+ p.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
+ p.on('response',r=>{if(r.status()>=400)errors.push([r.url(),r.status()])})
+ if(mode==='fallback')await p.addInitScript(()=>{HTMLCanvasElement.prototype.transferControlToOffscreen=undefined;const get=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,...args){return t==='webgl2'?null:get.call(this,t,...args)}})
+ await p.goto(base)
+ const shot=async label=>{
+  await p.waitForTimeout(260)
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
+  await sharp(await p.screenshot()).resize({width:Math.min(1000,width)}).jpeg({quality:90}).toFile('.checks/'+width+'-'+label+'.jpg')
+ }
+ const click=s=>p.locator(s).click()
+ const at=async id=>p.waitForFunction(id=>Math.abs(window.scrollY-document.querySelector(id).offsetTop)<4,id)
+ await p.waitForSelector('#stage.has-cup',{state:'attached'})
+ await p.waitForTimeout(1400)
+ await shot('home')
+ if(mode==='full')await p.waitForSelector('canvas')
+ if(mode!=='full')assert.equal(await p.locator('canvas').count(),0)
+ await click('.next')
+ await p.waitForTimeout(950)
+ assert.equal(await p.textContent('.caption h2'),'فلات وايت')
+ await shot('ceramic')
+ await p.keyboard.press('ArrowRight')
+ await p.waitForTimeout(970)
+ await shot('paper')
+ assert.equal(await p.textContent('.caption h2'),'أمريكانو')
+ await click('.prev')
+ if(mobile){
+   const session=await p.context().newCDPSession(p)
+   for (const [type,x] of [['touchStart',300],['touchMove',150],['touchEnd',0]]){
+     await session.send('Input.dispatchTouchEvent',{type,touchPoints:x?[{x,y:300}]:[]})
+   }
+   await p.waitForTimeout(200)
+   assert.equal(await p.textContent('.caption h2'),'أمريكانو')
+ }
+ await click('#menu')
+ await shot('menu')
+ await click('#directory a[href="#journey"]')
+ await at('#journey')
+ await click('.segments button:nth-child(2)')
+ await p.waitForFunction(()=>document.querySelector('.narrative h2').textContent==='التفتّح')
+ await p.waitForTimeout(920)
+ await shot('bloom')
+ await click('.segments button:last-child')
+ await p.waitForFunction(()=>document.querySelector('.narrative h2').textContent==='السكب')
+ await p.waitForTimeout(1000)
+ await shot('pour')
+ await click('.watch')
+ await p.waitForFunction(()=>document.querySelector('video').currentTime>.1)
+ await p.keyboard.press('Escape')
+ await p.waitForFunction(()=>document.querySelector('video').paused)
+ await click('#lang')
+ assert.equal(await p.getAttribute('html','lang'),'en')
+ await click('#menu')
+ await click('#directory a[href="#selection"]')
+ await at('#selection')
+ await shot('bag-en')
+ await click('#lang')
+ await shot('bag')
+ await click('#selection a')
+ await at('#bakery')
+ await shot('bread')
+ await click('#bakery a')
+ await at('#about')
+ await shot('cafe')
+ await click('footer a')
+ await at('#home')
+ await click('.discover')
+ await at('#journey')
+ await click('.brand')
+ await at('#home')
+ console.log('PASS',width,height,mode)
+ await p.close()
+}
+try{
+ await check(1440,900,'full')
+ await check(390,844,'full')
+ await check(768,1024,'still')
+ await check(360,740,'fallback')
+}finally{await browser.close();console.log(errors)}
+assert.deepEqual(errors,[])

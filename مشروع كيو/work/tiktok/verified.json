@@ -1,0 +1,20 @@
+[
+  {
+    "path": "Q-Mart-TikTok-4K60.mp4",
+    "frames": 1560,
+    "fps": 60,
+    "duration": 26,
+    "megabytes": 107.31,
+    "repeated": 0,
+    "maxHold": 1
+  },
+  {
+    "path": "Q-Mart-TikTok-1080p60.mp4",
+    "frames": 1560,
+    "fps": 60,
+    "duration": 26,
+    "megabytes": 35.29,
+    "repeated": 0,
+    "maxHold": 1
+  }
+]

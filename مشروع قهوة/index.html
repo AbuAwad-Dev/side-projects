@@ -1,0 +1,115 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>نمق للقهوة والمحمصة — NAMQ Coffee & Roastery</title>
+  <meta name="description" content="من الحبة إلى الكوب، اكتشف قهوة نمق ومحمصتها على مهل.">
+  <meta name="theme-color" content="#251109">
+  <link rel="icon" href="/logo.webp">
+  <link rel="preload" as="image" href="/iced.webp" fetchpriority="high" media="(min-width:761px) and (min-aspect-ratio:1/1)">
+  <link rel="preload" as="image" href="/phone-v1/iced.webp" fetchpriority="high" media="(max-width:760px), (max-aspect-ratio:1/1)">
+  <link rel="preload" as="image" href="/stage.webp" media="(min-width:761px) and (min-aspect-ratio:1/1)">
+  <link rel="preload" as="image" href="/phone-v1/stage.webp" media="(max-width:760px), (max-aspect-ratio:1/1)">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home" aria-label="نمق NAMQ"><img width="49" height="51" src="/logo.webp" alt=""><span>نمق<small>NAMQ</small></span></a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="#home" data-en="Home" aria-current="location">الرئيسية</a>
+      <a href="#journey" data-en="The journey">رحلة القهوة</a>
+      <a href="#selection" data-en="Our selection">مختاراتنا</a>
+      <a href="#about" data-en="About NAMQ">عن نمق</a>
+    </nav>
+    <div class="tools">
+      <button id="menu" aria-label="القائمة" aria-expanded="false" aria-controls="directory"><i></i><i></i></button>
+      <button id="lang" lang="en">EN</button>
+      <button class="motion-switch" data-en="Play motion">تشغيل الحركة</button>
+    </div>
+  </header>
+  <dialog id="directory" aria-label="القائمة">
+    <button class="round close" aria-label="إغلاق">×</button>
+    <img src="/logo.webp" alt="">
+    <nav></nav>
+    <button class="motion-switch"></button>
+    <span class="latin">NAMQ Coffee & Roastery</span>
+  </dialog>
+  <div id="stage" aria-hidden="true"></div>
+  <main>
+    <section id="home" aria-labelledby="title">
+      <div class="cover">
+        <h1 id="title" dir="ltr" aria-label="NAMQ Coffee & Roastery"><span>NA</span><span>MQ</span></h1>
+        <div class="portrait" aria-hidden="true"><picture><source media="(max-width:760px), (max-aspect-ratio:1/1)" srcset="/phone-v1/iced.webp"><img id="first" src="/iced.webp" fetchpriority="high" alt=""></picture></div>
+        <div class="slogan"><span data-en="Coffee, unhurried">قهوة على مهل</span></div>
+      </div>
+      <div class="bottom">
+        <div class="caption" aria-live="polite" aria-atomic="true">
+          <h2>سبانيش لاتيه</h2><small dir="ltr" lang="en">Iced Spanish Latte</small>
+        </div>
+        <a class="discover" href="#journey"><span data-en="Scroll to discover">مرّر للاكتشاف</span><span class="arrow"></span></a>
+        <div class="controls" dir="ltr">
+          <button class="round prev" aria-label="السابق"><span class="arrow"></span></button>
+          <button class="round next" aria-label="التالي"><span class="arrow"></span></button>
+          <span class="index"><b>01</b><i><span></span></i>03</span>
+        </div>
+      </div>
+    </section>
+    <section id="journey">
+      <div class="film">
+        <button class="frames" aria-label="إيقاف حركة التحضير">
+          <img class="poster" src="/film/00.webp" alt="" fetchpriority="low">
+        </button>
+        <div class="narrative">
+          <p class="kicker" data-en="From bean to cup">من الحبّة إلى الكوب</p>
+          <h2 data-en="The roast">التحميص</h2>
+          <p class="detail"></p>
+          <button class="watch"><span class="round">▷</span><span data-en="Watch the film">شاهد الفيلم</span></button>
+        </div>
+        <div class="segments">
+          <button data-en="The roast">التحميص</button>
+          <button data-en="The bloom">التفتّح</button>
+          <button data-en="The pour">السكب</button>
+        </div>
+      </div>
+    </section>
+    <section id="selection" class="feature">
+      <div class="copy">
+        <p class="kicker" data-en="From the roastery">من المحمصة</p>
+        <h2 data-en="Drip bags">أظرف التقطير</h2>
+        <p data-en="Your cup of NAMQ, wherever the morning finds you. Hang the filter on your cup and pour the water slowly.">قهوتك من نمق، وين ما بدأ صباحك. ثبّت الظرف على حافة كوبك وصبّ الماء على مهل.</p>
+        <a href="#bakery"><span data-en="From the bakery">من المخبز</span><span class="round"><span class="arrow"></span></span></a>
+      </div>
+    </section>
+    <section id="bakery" class="feature">
+      <span class="ground" aria-hidden="true"></span>
+      <div class="copy">
+        <p class="kicker" data-en="From the bakery">من المخبز</p>
+        <h2 data-en="Chocolate babka">بابكا الشوكولاتة</h2>
+        <p data-en="Twisted layers of soft dough and dark chocolate. Tear off a piece between sips of black coffee.">بين طيّات العجين الطريّ خيوط من الشوكولاتة الداكنة. خذ منها قطعة بين رشفة والثانية من قهوتك السوداء.</p>
+        <a href="#about"><span data-en="About NAMQ">عن نمق</span><span class="round"><span class="arrow"></span></span></a>
+      </div>
+    </section>
+    <section id="about">
+      <picture><source media="(max-width:760px), (max-aspect-ratio:1/1)" srcset="/phone-v1/cafe.webp"><img class="cafe" src="/cafe.webp" alt="" loading="lazy"></picture>
+      <div class="story">
+        <img src="/logo.webp" width="76" alt="">
+        <h2 data-en="Take your time">خذ وقتك</h2>
+        <p data-en="NAMQ is a Saudi coffee roastery and café. Our turtle is a quiet reminder to pause, breathe in the aroma of freshly ground beans and stay for one more story.">نمق قهوة ومحمصة سعودية. اخترنا السلحفاة عشان تذكّرنا نتمهّل، ونستمتع بريحة البنّ أول ما ينطحن، وبالسوالف اللي تطول حتى بعد آخر رشفة.</p>
+      </div>
+      <footer>
+        <span dir="ltr">© NAMQ Coffee & Roastery</span>
+        <a href="#home"><span data-en="Back to top">العودة للبداية</span><span class="round"><span class="arrow"></span></span></a>
+      </footer>
+    </section>
+  </main>
+  <dialog id="cinema" aria-label="فيلم نمق">
+    <button class="round close" aria-label="إغلاق">×</button>
+    <video muted playsinline loop controls preload="none" src="/namq.mp4"></video>
+    <img hidden class="film-backup" alt="تحضير القهوة">
+    <a href="/NAMQ.gif" target="_blank" rel="noopener" data-en="Open GIF">فتح GIF</a>
+  </dialog>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,20 @@
+[
+  {
+    "path": "work/tiktok/bench.mp4",
+    "frames": 30,
+    "fps": 60,
+    "duration": 0.5,
+    "megabytes": 6.47,
+    "repeated": 0,
+    "maxHold": 1
+  },
+  {
+    "path": "work/tiktok/test-only.mp4",
+    "frames": 30,
+    "fps": 60,
+    "duration": 0.5,
+    "megabytes": 1.88,
+    "repeated": 0,
+    "maxHold": 1
+  }
+]

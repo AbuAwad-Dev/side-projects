@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#e6fafc" />
+    <meta
+      name="description"
+      content="اكتشف كيو ومقاضيك اليومية وعروض التطبيق ومساعدك الذكي كيور. سعر أقل، قيمة أكثر."
+    />
+    <title>كيو | Q Mart — سعر أقل، قيمة أكثر</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="preload" href="/pepsi.webp" as="image" />
+    <link rel="preload" href="/noodles.webp" as="image" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol viewBox="0 0 24 24" id="download">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-3" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="spark">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M10 4Q11 13 20 14Q11 15 10 24Q9 15 0 14Q9 13 10 4M19 0Q19.4 4.6 24 5Q19.4 5.4 19 10Q18.6 5.4 14 5Q18.6 4.6 19 0"
+        />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="play">
+        <path d="M6 5Q6 2.8 8 4l12 7q1.6 1 0 2L8 20Q6 21.2 6 19Z" stroke="none" fill="currentColor" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="close"><path d="m6 6 12 12M6 18 18 6" /></symbol>
+    </svg>
+    <div id="stage">
+      <div class="studio"></div>
+      <div id="scene" aria-hidden="true"></div>
+      <div id="veil"></div>
+      <header>
+        <button class="brand" data-go="0" aria-label="كيو الرئيسية">
+          <img src="/logo.svg" alt="كيو" width="106" height="56" />
+        </button>
+        <nav aria-label="أقسام الموقع" id="nav">
+          <button data-go="0" aria-current="page">الرئيسية</button>
+          <button data-go="2">التطبيق</button>
+          <button data-go="3">العروض</button>
+          <button data-go="4">
+            <svg><use href="#spark" /></svg>كيور
+          </button>
+        </nav>
+        <div class="tools">
+          <button class="pill" data-go="5">
+            حمّل التطبيق <svg><use href="#download" /></svg>
+          </button>
+          <button id="menu" class="round" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+            <svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" /></svg>
+          </button>
+        </div>
+      </header>
+      <main>
+        <section class="hero">
+          <h1>
+            <span
+              >مقاضيك؟<svg class="rays" viewBox="0 0 70 80" aria-hidden="true">
+                <path
+                  d="M58 32 50 5Q48 -1 43 2Q39 4 42 11L55 34ZM37 49 10 30Q2 25 1 33Q0 38 8 41L36 52ZM33 65 9 69Q2 71 6 77Q8 80 16 77L34 68Z"
+                /></svg
+            ></span>
+            <span
+              >خلّها علينا<svg class="swash" viewBox="0 0 300 32" aria-hidden="true">
+                <path
+                  d="M2 26 Q83 -10 237 5 Q282 9 298 19 Q303 24 283 21 Q126 4 7 31 Q-3 33 2 26"
+                /></svg
+            ></span>
+          </h1>
+          <p>سعر أقل، قيمة أكثر</p>
+          <button id="watch" class="pill">
+            <span class="playIcon"
+              ><svg><use href="#play" /></svg></span
+            >شاهد الفيلم
+          </button>
+        </section>
+        <section class="gather" inert>
+          <h2>كلّها <em>بسلّة وحدة</em></h2>
+        </section>
+        <section class="side app" inert>
+          <h2>من جوّالك<br /><em>لباب بيتك</em></h2>
+          <p>تصفّح الأقسام، اختر مقاضيك، وخلّ التوصيل علينا.</p>
+          <div class="switch">
+            <button aria-pressed="true">الرئيسية</button><button aria-pressed="false">الأقسام</button>
+          </div>
+        </section>
+        <section class="side offer" inert>
+          <h2>خذ وحدة<br /><em>والثانية علينا</em></h2>
+          <p>مثال توضيحي لعرض 1+1 مجانًا. شوف العروض المتاحة اليوم في التطبيق.</p>
+          <button class="pill" id="split">
+            أعد الحركة <svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6" /></svg>
+          </button>
+        </section>
+        <section class="side assistant" inert>
+          <h2>
+            وش نطبخ؟<br /><em
+              >اسأل كيور<svg><use href="#spark" /></svg
+            ></em>
+          </h2>
+          <p>قل له وش في خاطرك، ويقترح لك المقاضي.</p>
+          <button class="pill" id="ask">
+            أبي أسوي كبسة دجاج <svg viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6" /></svg>
+          </button>
+          <small role="status">تجربة توضيحية للمساعد الذكي</small>
+        </section>
+        <section class="side last" inert>
+          <h2>حمّل كيو<br /><em>وخلّها أسهل</em></h2>
+          <div class="download">
+            <img src="/qr.png" width="108" height="108" alt="امسح رمز تحميل تطبيق كيو" />
+            <div>
+              <a class="pill" href="https://link-to.app/qeu" target="_blank" rel="noopener"
+                >حمّل التطبيق <svg><use href="#download" /></svg
+              ></a>
+              <a
+                class="store"
+                href="https://apps.apple.com/sa/app/id6754709202"
+                target="_blank"
+                rel="noopener"
+                >افتح في App Store ↗</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+      <div class="digits" aria-hidden="true" dir="ltr"><span>1</span><b>+</b><span>1</span></div>
+      <footer>
+        <div class="meter" dir="ltr">
+          <strong>01</strong><i><b></b></i>06
+        </div>
+        <button class="scroll">
+          <span class="mouse"></span><span>مرّر للاستكشاف</span
+          ><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></svg>
+        </button>
+        <button class="round pause" aria-pressed="false" aria-label="إيقاف الحركة" title="إيقاف الحركة">
+          <svg viewBox="0 0 24 24"><path stroke-width="3.5" d="M8.5 6v12M15.5 6v12" /></svg
+          ><svg><use href="#play" /></svg>
+        </button>
+      </footer>
+    </div>
+    <dialog aria-label="فيلم كيو">
+      <video muted playsinline loop controls preload="none" poster="/poster.webp">
+        <source src="/flight.webm" type="video/webm" />
+        <source src="/flight.mp4" type="video/mp4" />
+      </video>
+      <button class="round close" aria-label="إغلاق الفيلم">
+        <svg><use href="#close" /></svg>
+      </button>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

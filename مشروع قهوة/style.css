@@ -1,0 +1,252 @@
+@import "@fontsource/ibm-plex-sans-arabic/arabic-400.css";
+@import "@fontsource/ibm-plex-sans-arabic/arabic-500.css";
+@import "@fontsource/amiri/arabic-400.css";
+@import "@fontsource/bodoni-moda/latin-400.css";
+@import "lenis/dist/lenis.css";
+
+:root{--cream:#fff3da;--ink:#312017;--rust:#dc824d;--pad:4.45vw;--serif:Amiri,"Bodoni Moda",serif;--ease:cubic-bezier(.21,.75,.25,1)}
+*{box-sizing:border-box}
+body,h1,h2,p,dialog{margin:0}
+body{background:#1f0f08;color:var(--cream);font:400 16px/1.6 "IBM Plex Sans Arabic",Arial,sans-serif;overflow-x:clip}
+a,button{color:inherit;font:inherit;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{background:none;cursor:pointer;padding:0;border:0}
+:focus-visible{outline:2px solid #fb924d;outline-offset:5px}
+a,button,img{user-select:none}
+img{display:block}
+::selection{color:var(--cream);background:#a14e25}
+header,.bottom,footer{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding-inline:var(--pad);position:absolute;width:100%;z-index:6}
+header{top:0;position:fixed;padding-block:clamp(18px,3.7svh,44px);transition:color .24s,background-color .24s,padding .3s}
+header.scrolled{background:#190e09d9;padding-block:13px}
+header.light{background:#f2e7d4eb;color:var(--ink)}
+.brand{display:flex;align-items:center;justify-self:start;gap:10px;direction:rtl}
+.brand img,.story img,#directory img{filter:brightness(0) invert(94%) sepia(11%) saturate(535%)}
+.light .brand img{filter:none}
+.brand img{transition:transform .55s var(--ease)}
+.brand span{font:500 35px/.97 "IBM Plex Sans Arabic";display:grid;text-align:center;transform:translateY(-2px)}
+.brand small{font:11px/1 Arial;letter-spacing:.24em;margin:6px -2px 0 0}
+header nav,.tools{display:flex;align-items:center;gap:clamp(28px,3.65vw,78px)}
+header nav a{position:relative;padding:10px 0;font-weight:500;font-size:clamp(15px,1.14vw,21px)}
+header nav a:after{content:"";position:absolute;width:5px;height:5px;background:#efa061;border-radius:50%;left:calc(50% - 2px);bottom:0;transform:scale(0);transition:transform .35s}
+header nav a[aria-current]:after{transform:scale(1)}
+.tools{justify-self:end;direction:ltr;gap:16px}
+#menu,.round{width:clamp(46px,3.65vw,65px);aspect-ratio:1;border:1px solid color-mix(in srgb,currentColor 55%,transparent);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:color .3s,background-color .3s,border-color .3s}
+#menu{flex-direction:column;gap:6px}
+#menu i{width:41%;height:1px;background:currentColor}
+#lang{font:14px/1 Arial;letter-spacing:.05em;min-width:44px;min-height:44px}
+[lang=en] #lang{font:20px "IBM Plex Sans Arabic"}
+section{position:relative;min-height:100svh}
+#home{height:100svh;background:#371607 url(/stage.webp) center/cover;overflow:clip;touch-action:pan-y pinch-zoom}
+#stage{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;direction:ltr}
+#stage canvas,#stage img{position:absolute;top:0;left:0;display:block}
+.cover,.portrait{position:absolute;inset:0;pointer-events:none}
+#home:before,#home:after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;transition:opacity .38s var(--ease)}
+#home:before{background:#201109}
+#home:after{background:url('/logo.webp') center 46% / min(14vw,88px) auto no-repeat;filter:invert(1);animation:swim 1s ease-in-out infinite alternate}
+@keyframes swim{from{transform:translateY(9px) rotate(-5deg)}to{transform:translateY(-9px) rotate(6deg)}}
+.loaded #home:before,.loaded #home:after{opacity:0;animation-play-state:paused}
+#home:focus,section:focus{outline:0}
+#title{width:84%;display:flex;justify-content:space-between;position:absolute;left:8%;top:44%;transform:translateY(-50%);font:400 25.3vw/1 "Bodoni Moda",serif;color:#ffefd0;letter-spacing:-.064em}
+#title span{padding-right:.058em}
+.portrait img{height:min(56svh,37vw);transform:translate(-50%,-50%) rotate(11deg);position:absolute;left:50%;top:45%}
+#stage.has-cup + main .portrait{display:none}
+.slogan,.discover{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;text-align:center}
+.slogan{top:76%;display:flex;gap:1.6vw;align-items:center;font:400 clamp(30px,3.1vw,62px)/1.45 var(--serif)}
+.slogan:before,.slogan:after{content:"";height:1px;width:3.5vw;background:#ffe3b684}
+.bottom{bottom:5.4svh;align-items:end;grid-template-columns:1fr 1fr}
+.caption{justify-self:start;text-align:start}
+.caption h2{font:500 clamp(21px,1.8vw,36px)/1.4 "IBM Plex Sans Arabic",Arial,sans-serif}
+.caption small{display:block;text-transform:uppercase;font:11px/1.5 Arial;letter-spacing:.18em;margin-top:6px;color:#f3d9bc}
+[lang="en"] .caption small{font:15px "IBM Plex Sans Arabic";letter-spacing:0}
+[lang="en"] .tools{direction:rtl}
+[lang="en"] .slogan{font-size:min(3.1vw,5.6svh)}
+[lang="en"] .segments button{direction:ltr}
+.controls{justify-self:end;display:flex;gap:10px;align-items:center}
+.arrow{display:block;position:relative;height:1px;width:21px;background:currentColor;transform:rotate(90deg)}
+.arrow:before{position:absolute;right:0;top:-4px;width:8px;height:8px;content:"";transform:rotate(45deg);border-top:1px solid;border-right:1px solid}
+.prev .arrow{transform:rotate(180deg)}
+.next .arrow{transform:none}
+.index{font:13px Arial;letter-spacing:.05em;display:flex;align-items:center;gap:14px;margin-left:14px;color:#cbaf98;font-variant-numeric:tabular-nums}
+.index b{font-weight:400;color:var(--cream)}
+.index i{width:5vw;height:1px;background:#fff3da48;display:block}
+.index i span{display:block;background:var(--cream);width:100%;height:1px;transform:scaleX(.3333);transform-origin:left;transition:transform .6s var(--ease)}
+.discover{display:grid;justify-items:center;gap:18px;bottom:-1svh;font-size:13px;color:#ffe7cb;padding:6px 18px 14px}
+.discover .arrow{width:24px}
+dialog{max-width:100%;max-height:100%;width:100%;height:100%;color:var(--cream);background:#232817;border:0;padding:0}
+dialog[open]{display:flex;align-items:center;justify-content:center;flex-direction:column}
+dialog::backdrop{background:#170d09}
+.close{position:absolute;top:4svh;inset-inline-end:var(--pad);font:300 30px/1 Arial}
+#directory nav{display:grid;text-align:center;margin:5vh 0;font:clamp(30px,min(6.8vh,7vw),82px)/1.65 var(--serif)}
+#directory img{width:65px}
+.latin{font:14px "Bodoni Moda";letter-spacing:.11em}
+#journey{height:310svh;background:#170e09}
+.film{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding:0 9vw;overflow:hidden}
+.frames{position:absolute;left:8%;width:46%;aspect-ratio:1.22;max-height:72svh;overflow:hidden;border-radius:50% 50% 4px 4px / 61% 61% 4px 4px}
+.frames img{position:absolute;width:100%;height:100%;object-fit:cover}
+.frames{direction:ltr;container-type:size}
+.frames img{inset:0}
+.frames img[hidden],.film-backup[hidden],video[hidden]{display:none}
+.frames .sequence{inset:50% auto auto 50%;width:max(606%,918.182cqh);height:auto;max-width:none}
+.frames.paused:after{content:'▷';position:absolute;inset:0;display:grid;place-items:center;font:44px Arial;background:#14080250}
+.film-backup{max-width:94vw;max-height:72svh}
+#cinema a{padding:12px 20px;text-decoration:underline;text-underline-offset:5px}
+.motion-switch{font-size:14px;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+#directory .motion-switch{margin-bottom:2svh}
+html:not(.reduced) header .motion-switch{display:none}
+@media(max-width:380px){header .motion-switch{font-size:12px}}
+.narrative,.copy{position:relative;width:36%;margin-left:auto;direction:rtl}
+:lang(en) .narrative,:lang(en) .copy{direction:ltr;margin-left:auto}
+.film,.feature{direction:rtl}
+.kicker{font-weight:500;color:#e4a574;font-size:clamp(16px,1.3vw,24px)}
+section:not(#home) h2{font:400 clamp(58px,6.6vw,148px)/1.34 var(--serif);margin:.22em 0}
+section:not(#home) p:not(.kicker){font-size:clamp(17px,1.44vw,26px);line-height:1.85;max-width:32em;text-wrap:pretty}
+.watch,.copy a,footer a{display:inline-flex;align-items:center;gap:16px;margin-top:4.7vh}
+.watch .round{font:20px Arial;padding-left:2px}
+.segments{position:absolute;inset:auto 9% 5svh;display:flex;gap:2%}
+.segments button{flex:1;position:relative;text-align:start;border-top:1px solid #fff4;padding:14px 0;color:#b59b88;transition:color .25s}
+.segments button.active{color:var(--cream)}
+.segments i{position:absolute;inset:-1px 0 auto;height:1px;background:#fac098;transform-origin:right}
+#cinema{background:#0c0805}
+video{width:min(95vw,105svh,1000px);max-height:75svh}
+.feature{display:flex;align-items:center;padding:0 9%;overflow:clip}
+#selection{background:#f2e7d4;color:#332416}
+#selection .kicker{color:#914316}
+#bakery{background:#30351e}
+.copy{width:42%;z-index:3}
+.copy h2{white-space:nowrap}
+:lang(en) .copy h2{white-space:normal;font-size:clamp(47px,5.8vw,132px)}
+#about{display:grid;place-items:center;isolation:isolate;overflow:hidden;text-align:center;background:#140c06}
+@media (min-aspect-ratio: 2/1){#title{font-size:min(23vw,47svh);width:min(84%,163svh);left:50%;translate:-50% 0}}
+#about > picture{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.cafe{position:absolute;left:0;top:-7.5%;width:100%;height:115%;object-fit:cover;opacity:.48}
+.story{padding:115px 6vw;max-width:830px;text-shadow:0 1px 22px #170e09}
+.story img{margin:auto}
+.story p{margin:auto}
+footer{bottom:5%;grid-template-columns:auto auto;justify-content:space-between;font:14px Arial}
+footer a{margin:0;font:16px "IBM Plex Sans Arabic",Arial}
+footer .arrow{transform:rotate(-90deg)}
+@media (hover:hover){
+ header nav a:hover:after{transform:scale(1)}
+ .brand:hover img{transform:rotate(-18deg)}
+ button.round:hover,#menu:hover,a:hover .round,.watch:hover .round{background:var(--cream);color:var(--ink);border-color:transparent}
+ #selection a:hover .round,.light #menu:hover{background:var(--ink);color:var(--cream)}
+ #directory a:hover,.segments button:hover,#lang:hover{color:#eea169}
+}
+@media(max-aspect-ratio:1/1),(max-width:760px){
+ :root{--pad:5.5vw}
+ #home{background-image:url(/phone-v1/stage.webp)}
+ header nav{display:none}
+ header{grid-template-columns:auto auto}
+ .brand img{width:42px;height:43px}
+ .brand span{font-size:30px}
+ .brand small{font-size:10px}
+ .tools{gap:6px}
+ #title{font-size:27.4vw;width:94%;left:3%;top:43%}
+ #title span:first-child{scale:.84 1;transform-origin:left}
+ #title span:last-child{scale:.84 1;transform-origin:right}
+ [lang="en"] .slogan{font-size:min(6.5vw,4.5svh)}
+ .portrait img{height:min(48svh,66vw);top:44%}
+ .slogan{top:71%;font-size:clamp(27px,6.4vw,42px);gap:4vw}
+ .slogan:before,.slogan:after{width:8vw}
+ .bottom{bottom:5svh;align-items:center}
+ .caption h2{font-size:20px}
+ .caption small{font-size:9px;letter-spacing:.14em}
+ .controls{gap:9px}
+ .index{display:none}
+ .discover{bottom:8.5svh;font-size:12px;gap:14px}
+ .discover .arrow{width:19px}
+ .film,.feature{flex-direction:column;justify-content:center;padding:8svh 6% 0;gap:3svh}
+ .film{padding:2svh 6% 0}
+ .frames{position:relative;inset:auto;width:min(95%,58svh);height:34svh;flex:none}
+ .narrative,.copy{width:100%;text-align:center}
+ section:not(#home) h2,:lang(en) .copy h2{font-size:clamp(36px,min(6.4svh,11vw),74px);margin:.1em auto}
+ section:not(#home) p:not(.kicker){font-size:clamp(15px,2svh,20px);margin:auto;line-height:1.6}
+ .watch,.copy a{margin:2svh 0 0;font-size:15px}
+ .watch .round,.copy .round{width:40px}
+ .segments{bottom:1svh;inset-inline:6%}
+ .segments button{text-align:center;font-size:14px}
+ .copy{margin-top:38svh}
+ .story img{width:55px;margin-bottom:20px}
+ footer,footer a{font-size:12px;gap:7px}
+ .story{padding:96px 8%}
+ #directory nav{font-size:clamp(32px,6svh,55px)}
+}
+@media(max-height:650px){
+ header,header.scrolled{padding-block:9px}
+ .brand img{width:36px;height:37px}
+ .brand span{font-size:25px}
+ #menu,.round{width:40px}
+ .slogan{font-size:24px;top:72%}
+ .discover{gap:10px;font-size:11px}
+ .narrative .kicker{display:none}
+ .frames{height:27svh}
+ .watch,.copy a{margin-top:8px}
+ .story img{display:none}
+}
+@media(max-height:530px) and (orientation:landscape){
+ #title{font-size:22vw;left:12%;width:76%}
+ .slogan,.discover,.kicker{display:none}
+ .bottom{bottom:3%}
+ .film,.feature{display:flex;flex-direction:row;padding:7vh 5% 0}
+ .frames{position:absolute;width:43%;height:58svh;left:4%}
+ .copy,.narrative{margin:0 0 0 auto;width:43%}
+ section:not(#home) h2,:lang(en) .copy h2{font-size:36px}
+ section:not(#home) p:not(.kicker){font-size:14px}
+ .segments{bottom:0}
+ .segments button{padding:6px 0}
+}
+.reduced *,.reduced *::before,.reduced *::after{transition:none!important;animation:none!important}
+.reduced #journey{height:125svh}
+
+/* Light, paper grain and the engraved sprig use the same palette as the opening photograph. */
+:root{--plaster:url('/stage.webp');--sprig:url('/coffee-sprig.svg')}
+.film,.feature{isolation:isolate}
+.film::before,.feature::before,.film::after,.feature::after{
+ content:"";position:absolute;pointer-events:none;z-index:-1
+}
+.film{
+ background:radial-gradient(ellipse 62% 88% at 24% 48%,#784023 0%,#462311 48%,#25150f 78%,#190e09 100%)
+}
+.film::before,.feature::before{
+ inset:0;background:var(--plaster) center/cover;mix-blend-mode:luminosity;opacity:.33
+}
+.film::after,.feature::after{
+ width:clamp(340px,34vw,820px);aspect-ratio:1;right:-7vw;top:-6vw;
+ background:var(--sprig) center/contain no-repeat;opacity:.24;
+ mask-image:linear-gradient(157deg,#000 30%,#0001 75%,transparent 84%)
+}
+.frames{
+ outline:1px solid #fcd09799;outline-offset:clamp(6px,.78vw,15px);
+ box-shadow:0 26px 50px -16px #0e0602a3;background:#251107
+}
+.frames:focus-visible{outline:2px solid #ffcb86}
+.segments button{color:#dec5ad}
+.segments button.active{color:#ffdfb3}
+.watch .round{font-size:0}
+.watch .round::after{content:'';width:13px;height:16px;clip-path:polygon(0 0,100% 50%,0 100%);background:currentColor}
+#selection{background:radial-gradient(ellipse at 27% 40%,#fff8e8,#f4e9d5 46%,#e3ceb0 100%)}
+#selection::before{opacity:.18;mix-blend-mode:soft-light;filter:grayscale(1)}
+#selection::after{transform:rotate(-10deg) translateY(-9%);filter:brightness(.38) sepia(.7);opacity:.18}
+#bakery{background:radial-gradient(ellipse at 29% 45%,#717346 0%,#484e29 30%,#2b341c 68%,#1c2415 100%)}
+#bakery::before{opacity:.22;transform:scaleX(-1)}
+#bakery::after{top:auto;bottom:-10vw;right:-8vw;transform:scaleY(-1);opacity:.23}
+#bakery .kicker{color:#ffd3a0}
+@media(min-width:761px) and (min-aspect-ratio:17/10){.frames{max-height:66svh}}
+#bakery .ground{
+ position:absolute;left:8%;width:39%;height:10%;top:78%;pointer-events:none;
+ background:radial-gradient(ellipse,#120e04a3 0%,transparent 68%);
+ transform:rotate(-3deg);opacity:.8
+}
+.story{background:radial-gradient(ellipse closest-side,#1a0c058c,transparent 100%)}
+.story p{font-weight:500}
+@media(max-aspect-ratio:1/1),(max-width:760px){
+ :root{--plaster:url('/phone-v1/stage.webp')}
+ .film::after,.feature::after{width:56vw;right:-14vw;top:2svh}
+ #bakery::after{bottom:-12vw;right:-17vw}
+ #bakery .ground{left:23%;width:54%;top:45%;height:5%}
+ .film{background:radial-gradient(ellipse at 29% 26%,#764223,#371c0e 39%,#190e09 80%)}
+}
+@media(max-height:530px) and (orientation:landscape){
+ #bakery .ground{left:8%;width:39%;top:78%}
+ .film::after,.feature::after{width:30vw}
+}
+

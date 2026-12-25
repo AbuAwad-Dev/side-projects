@@ -1,0 +1,93 @@
+  // Injected only in the dedicated local capture pages.
+  stage.resize(state.w,state.h,devicePixelRatio)
+  if(!stage.gpu) throw Error('WebGL required')
+  const css = document.createElement('style')
+  css.textContent = `
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .side{top:69%;width:90%}
+    .last{top:68%}
+    .side h2{font-size:7.15vw}
+    .side{left:48%}
+    .side p{max-width:81vw}
+    header{top:4.3vh}
+    footer{bottom:4.5vh}
+    .side p{margin:.85vh auto 1.35vh}
+    .download{margin-top:1.9vh}
+    .assistant small{margin-top:.9vh}
+    #clip{position:fixed;inset:0;display:grid;place-items:center;z-index:99;background:#001f31ae}
+    #mini{position:relative;width:396px;height:396px;border-radius:28px;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse 65% 64% at 50% 52%,#fff 0%,#f7feff 36%,transparent 90%),linear-gradient(173deg,#a9eaf4 -13%,#e0f9fe 39%,#d2f6fb 65%,#90dfed 115%);box-shadow:0 14px 42px #00223142}
+    #mini .close{z-index:3} #mini #playfield{position:absolute;inset:0}
+    #stage{transform-origin:50% 50%}
+    .hero{top:50.8%}
+    .hero p{margin-top:3.25vh}
+    .tap{position:fixed;border:2px solid white;box-shadow:0 0 4px #004f6977;border-radius:100%;width:35px;height:35px;background:#fff3;z-index:1000;pointer-events:none}
+    .mouse::before{transform:translateY(var(--dash,0px))}
+  `
+  document.head.append(css)
+  const clip = document.createElement('div')
+  clip.id='clip'
+  clip.innerHTML='<div id="mini"><div id="playfield"></div></div>'
+  document.body.append(clip)
+  $('#mini').append($('.close').cloneNode(true))
+  const burst=makeStage($('#playfield'),images,true)
+  burst.resize(396,396,devicePixelRatio)
+  const square=makeWorld(burst,$('#playfield'))
+  const ring=document.createElement('div')
+  ring.className='tap'
+  document.body.append(ring)
+  await document.fonts.ready
+  await $('header img').decode()
+  await $('.download img').decode()
+  
+  const S=(t,a,b)=>.5-.5*Math.cos(Math.PI*clamp((t-a)/(b-a)))
+  const r=(t,a,b,from,to)=>from+(to-from)*S(t,a,b)
+  function press(sel,t,a){
+    const button=$(sel),f=clamp((t-a)/.48)
+    button.style.transform='scale('+(1-.075*windowed(t,a-.1,a+.04,a+.04,a+.28))+')'
+    if(f===0||f===1)return
+    const {left,top,width,height}=button.getBoundingClientRect()
+    ring.style.transform='translate(-50%,-50%) scale('+(.4+1.4*f)+')'
+    ring.style.left=left+width*.5+'px'
+    ring.style.top=top+height*.5+'px'
+    ring.style.opacity=(1-f)*.78
+  }
+  const timeline=(t)=>r(t,4.22,7.53,0,1.41)+r(t,8.14,11.01,0,1.32)+r(t,13.03,15.76,0,1.2)+r(t,17.40,19.66,0,1.25)+r(t,22.34,24.59,0,1.42)
+  function capture(t){
+    const p=Math.min(end,timeline(t))
+    state.t=t+1.1
+    state.px=.36*Math.sin(t*1.77)*(.52+.48*Math.cos(t*.5))
+    state.py=.28*Math.cos(t*1.17)
+    state.tab=S(t,11.91,12.36)
+    state.ask=S(t,20.39,21.21)
+    const back=clamp((t-16.48)/.79)-1
+    state.split=1-S(t,16.10,16.48)+(1+2.75*back**3+1.75*back**2)
+    sync(p)
+    const idx=t<12.08?0:1
+    tabs.forEach((b,j)=>b.setAttribute('aria-pressed',j===idx))
+    numbers.forEach((num,i)=>num.style.transform='translateX('+(1-state.split)*(i?-105:105)+'%)')
+    const answered=t>=20.74
+    $('.assistant small').textContent=answered?'اقتراح توضيحي • دجاج، أرز، طماطم وبهارات':'تجربة توضيحية للمساعد الذكي'
+    $('#ask').firstChild.textContent=answered?'جرّب مرّة ثانية ':'أبي أسوي كبسة دجاج '
+    $('.mouse').style.setProperty('--dash',(2.4+2.4*Math.sin(t*4))+'px')
+    $('#scene').style.transform='scale('+(1-.085*(1-clamp(t/.94))**3-.049*(1-S(t,4.2,4.8)))+')'
+    $('h1').style.transform='translateY('+(14*(1-clamp(t/.75))**3)+'px)'
+    const open=windowed(t,1.59,1.94,3.60,3.99)
+    clip.style.visibility=open?'visible':'hidden'
+    clip.style.opacity=open
+    $('#mini').style.transform='scale('+(.79+.21*open)+')'
+    $('#stage').style.transform='none'
+    if(open>0){
+      square({...state,px:0,py:0,p:1.4,w:396,h:396,film:.185+(t-1.69)/2.1})
+    }
+    ring.style.opacity=0
+    press('#watch',t,1.50)
+    press('#mini .close',t,3.57)
+    press('.switch button:last-child',t,11.89)
+    press('#split',t,16.07)
+    press('#ask',t,20.35)
+    paint(state)
+  }
+  capture(0)
+  window.shoot=capture
+  return
+

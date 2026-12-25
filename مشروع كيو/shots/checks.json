@@ -1,0 +1,79 @@
+[
+  {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "fps": 60,
+    "resolution": 1366
+  },
+  [
+    "playing",
+    true
+  ],
+  [
+    "dialog closed",
+    true
+  ],
+  [
+    "pause",
+    true
+  ],
+  [
+    "wheel reversed",
+    true
+  ],
+  [
+    "app tab",
+    true
+  ],
+  [
+    "assistant",
+    true
+  ],
+  [
+    "official link",
+    true
+  ],
+  [
+    "live return",
+    true
+  ],
+  [
+    "mobile menu",
+    true
+  ],
+  [
+    "app tab",
+    true
+  ],
+  [
+    "assistant",
+    true
+  ],
+  [
+    "official link",
+    true
+  ],
+  [
+    "reduced return",
+    true
+  ],
+  [
+    "app tab",
+    true
+  ],
+  [
+    "assistant",
+    true
+  ],
+  [
+    "official link",
+    true
+  ],
+  [
+    "noGL return",
+    true
+  ],
+  [
+    "errors []",
+    true
+  ]
+]

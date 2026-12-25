@@ -1,0 +1,11 @@
+node_modules/
+dist/
+work/frames/
+work/*.png
+Q-Mart.html
+*.zip
+
+# Alternate exports kept locally
+/OpusSolutions-Q-Mart-Desktop-4K60.mp4
+/Q-Mart-TikTok-4K60.mp4
+/Q-Mart-TikTok-1080p60.mp4

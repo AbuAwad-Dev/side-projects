@@ -1,0 +1,122 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:alex;src:url('/node_modules/@fontsource-variable/alexandria/files/alexandria-arabic-wght-normal.woff2');font-weight:100 900}
+*{box-sizing:border-box}
+body{margin:0;width:1536px;height:864px;overflow:hidden;background:#090a0c;color:white;font:15px "Segoe UI",Arial}
+#open,#end,#browser{position:absolute;inset:0;overflow:hidden}
+#open{background:radial-gradient(ellipse at 77% 36%,#25272d 0%,#121318 33%,#08090b 68%)}
+#open:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff24 .8px,transparent 1px);background-size:19px 19px;mask-image:linear-gradient(100deg,#000,transparent 62%,#000)}
+#editor{position:absolute;top:73px;left:60px;width:805px;height:718px;border:1px solid #43454a;border-radius:15px;overflow:hidden;background:#18191c;box-shadow:0 30px 65px #0006;font-size:14px;color:#ccc}
+#edbar,.controls,.bar,.address,.tab,#word,.tree div,.files,#brand,.url,.icons{display:flex;align-items:center}
+#edbar{height:43px;border-bottom:1px solid #2a2b31;padding:0 16px;gap:20px}
+.controls{gap:8px}
+.controls i{background:#ff625c;width:12px;height:12px;border-radius:50%}.controls i+i{background:#ffbc35}.controls i+i+i{background:#2ac840}
+#search{margin-left:129px;background:#232429;border:1px solid #37383e;border-radius:7px;width:300px;text-align:center;line-height:26px;font-size:13px}
+#sidebar{position:absolute;top:43px;left:0;width:191px;height:650px;border-right:1px solid #303036}
+.icons{position:absolute;top:0;bottom:0;width:46px;flex-direction:column;gap:27px;padding:16px 0;color:#909198;border-right:1px solid #2f3034}
+svg{width:20px;height:20px;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;fill:none;flex-shrink:0}
+.icons svg{width:23px;height:23px}
+.tree{margin-left:46px}.tree div{padding-left:14px;height:27px;gap:8px}.tree div.nest{padding-left:30px}
+.tree span{color:#81b4da} .tree b,.files b{font:bold 12px Arial;color:#f4db67}
+.files{gap:11px;border-bottom:1px solid #2c2e31;height:40px}
+.files span{display:flex;align-items:center;gap:9px;padding:0 12px;height:40px;border-right:1px solid #2c2e31}
+.active{color:#fff;background:#1f2024;border-top:2px solid #48a4f2}
+.panel{position:absolute;left:190px;right:0;top:43px;bottom:24px}
+.sub{padding:5px 20px;background:#1f2024;color:#aaa}
+#screen{height:411px;overflow:hidden;background:#1f2024}
+#source{font:16px/25px Consolas,monospace;white-space:pre;color:#9cdcfe}
+#source i{display:inline-block;text-align:right;width:42px;margin-right:18px;font-style:normal;color:#83858e}
+#source .fn{color:#dcdcaa}#source .k{color:#c586c0}#source .v{color:#569cd6}#source .p{color:#dedede}#source .s{color:#ce9178}#source .n{color:#b5cea8}
+.terminal{border-top:1px solid #37383b;font:16px/24px Consolas;background:#1f2024;height:180px;padding:14px 19px}
+.termhead{font:12px "Segoe UI";word-spacing:15px;color:#a8a9af;margin-bottom:15px}
+.termhead span{color:white;border-bottom:1px solid #46a8ff;padding-bottom:5px}
+#foot{position:absolute;bottom:0;left:0;right:0;background:#206fa7;line-height:24px;padding:0 14px;color:white;font-size:12px}
+#title{position:absolute;left:866px;right:0;top:205px;text-align:center}
+.mark{width:239px;margin:-40px auto -32px;filter:drop-shadow(0 14px 18px #0005)}
+#word{justify-content:center;font:47px Arial;letter-spacing:-3px}
+#title h1,#title h2{font-family:alex;line-height:1.5;margin:0}
+#title h1{font-weight:730;font-size:52px;margin:64px 0 12px}
+#title h2{font-weight:390;font-size:29px;color:#d7dadd}
+#browser{background:#1b1d21}
+.bar{height:36px;padding:0 18px;gap:22px}
+.tab{height:32px;width:248px;margin-top:4px;border-radius:11px 11px 0 0;background:#303237;padding:0 13px;font-size:13px;gap:12px}
+.tab img{width:27px}.tab span{margin-left:auto;font-size:18px}
+.address{height:36px;background:#303237;padding:0 17px;gap:20px;color:#e0e3e8}
+.address svg,.bar svg{width:17px;height:17px}
+.url{background:#1e2023;height:28px;flex:1;border-radius:22px;gap:12px;padding:0 13px;font-size:14px;color:#b8babd}
+.url span{color:#f2f4f6}.url svg:last-child{margin-left:auto}
+#brand{position:absolute;right:24px;top:-2px;height:40px;font:21px Arial;letter-spacing:-1.1px;color:#eee}
+#brand img{width:53px}
+.bar{height:45px}
+.tab{height:39px;margin-top:6px}
+.address{height:27px}
+.address svg{width:15px;height:15px}
+.url{height:22px;font-size:13px}
+#brand{height:45px;top:0;font-size:23px}
+#caption{position:absolute;inset:0 0 auto;height:45px;display:flex;align-items:center;justify-content:center;gap:13px;font:650 28px/1.35 alex;color:#f6f7f9;white-space:nowrap}
+#caption svg{width:34px;height:34px;stroke-width:2.35;color:#b8f1f6;transform:rotate(-9deg)}
+#caption span{font-size:26.5px;transform:translateY(-4px)}
+#caption strong{color:#b8f1f6;font-weight:740}
+#screen{position:relative}
+#source{font-size:17px;line-height:26px}
+#handle{position:absolute;top:0;right:1px;width:8px;height:52px;background:#77797e99}
+iframe{width:1536px;height:792px;border:0;display:block}
+#pointer{position:absolute;top:0;left:0;transform-origin:3px 3px;filter:drop-shadow(0 3px 3px #00122052);width:36px;height:36px;pointer-events:none}
+#ring{position:absolute;top:-26px;left:-26px;width:52px;height:52px;border:1.9px solid #fff;border-radius:50%;box-shadow:0 1px 4px #071f3455;opacity:0}
+#end{background:#faf8fb}
+#endart{position:absolute;left:-455px;top:0;height:100%;mask-image:linear-gradient(to right,black 0%,black 38%,transparent 44%)}
+#endlock{position:absolute;width:876px;right:50px;height:248px;top:299px;overflow:hidden;mask-image:linear-gradient(to right,transparent,black 4%,black 96%,transparent)}
+#endlock img{position:absolute;top:-150px;right:-70px;height:549px;mask-image:linear-gradient(transparent 25%,black 32%,black 68%,transparent 74%)}
+#credit{position:absolute;top:561px;right:50px;width:876px;text-align:center;font:400 28px Arial;letter-spacing:-.75px;color:#3c3c41}
+</style>
+<div id="end">
+ <img id="endart" src="/opussolutions/Main/OpusSolutions-Banner.png">
+ <div id="endlock"><img src="/opussolutions/Main/OpusSolutions-Banner.png"></div>
+ <div id="credit">Designed &amp; Developed by <b>Opus</b>Solutions</div>
+</div>
+<div id="open">
+ <div id="editor">
+ <div id="edbar"><div class="controls"><i></i><i></i><i></i></div><div id="search">Q-Mart — Visual Studio Code</div><span style="margin-left:auto">◧　◫　···</span></div>
+ <div id="sidebar"><div class="icons">
+ <svg viewBox="0 0 24 24" style="color:white"><path d="M14 7V4L11 1H2V18H6M8 7H17L21 11V23H8ZM17 7V11H21"/></svg>
+ <svg viewBox="0 0 24 24"><circle cx="14" cy="9" r="7.5"/><path d="M9 15L2 22"/></svg>
+ <svg viewBox="0 0 24 24"><circle cx="6" cy="4" r="2.5"/><circle cx="6" cy="20" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 6V17M6 17C6 11 18 15 18 9"/></svg>
+ <svg viewBox="0 0 24 24"><path d="M4 3L20 13L4 22Z"/></svg>
+ <svg viewBox="0 0 24 24"><path d="M2 4H10V12H2ZM2 14H10V22H2ZM12 14H20V22H12ZM16 1L22 7L16 13L10 7Z"/></svg>
+ </div>
+ <div class="tree"><div style="font-size:12px;height:43px">EXPLORER　···</div><div style="font-weight:600">⌄ Q-MART</div><div>› <span>▰</span> art</div><div>› <span>▰</span> public</div><div>⌄ <span>▰</span> src</div><div class="nest" style="background:#34363c"><b>JS</b>main.js</div><div class="nest"><b>JS</b>render.js</div><div class="nest"><span>#</span>style.css</div><div class="nest"><b>JS</b>world.js</div><div> <b style="color:#e78c64">&lt;&gt;</b>index.html</div><div><b>{ }</b>package.json</div></div></div>
+ <div class="panel"><div class="files"><span class="active"><b>JS</b> main.js　 ×</span><span><b>JS</b> world.js</span><span><b style="color:#63a6ef">#</b> style.css</span></div>
+ <div class="sub">src　›　<b style="color:#e7d75a">JS</b> main.js　›　boot</div>
+ <div id="screen"><div id="source"></div><div id="handle"></div></div>
+ <div class="terminal"><div class="termhead">PROBLEMS OUTPUT DEBUG-CONSOLE <span>TERMINAL</span> PORTS</div>
+ <div><b style="color:#7ad99c">➜</b> <span style="color:#77dbf4">Q-Mart</span> <span id="cmd"></span><span id="caret">▎</span></div>
+ <div id="result"><div style="margin:9px 0"><b style="color:#84dca3">VITE v8.4.6</b>　ready</div>➜　 Local:　<a id="link" style="color:#70dfff">http://127.0.0.1:5173/</a></div>
+ </div></div><div id="foot">⑂　main　　 ⓧ 0　 ⚠ 0 <span style="float:right">Spaces: 2　　 UTF-8　　 LF　　 { } JavaScript　　 Prettier</span></div></div>
+ <div id="title"><img class="mark" src="/opussolutions/Main/OpusSolutions-Transparent.png"><div id="word"><b>Opus</b>Solutions</div><h1 dir="rtl">من إبداع مطوّرينا</h1><h2 dir="rtl">تصميم وتطوير موقع كيو مارت</h2></div>
+</div>
+<div id="browser">
+ <div id="caption" dir="rtl">
+  <span>لمّا تسوّي موقعك <strong>عندنا</strong></span>
+  <svg viewBox="0 0 36 36" aria-hidden="true">
+   <circle cx="18" cy="18" r="15.5"/>
+   <path d="M11.9 13.9v2.15" stroke-width="3.35"/>
+   <path d="M20.4 15.4q2.7-3.45 5.6-.25M11.6 22q6.3 7.55 13.1-.82"/>
+  </svg>
+ </div>
+ <div class="bar"><div class="controls"><i></i><i></i><i></i></div><div class="tab"><img src="/logo.svg">Q Mart　|　كيو<span>×</span></div><svg viewBox="0 0 24 24"><path d="M4 12H20M12 4V20"/></svg>
+ <div id="brand"><img src="/opussolutions/Main/OpusSolutions-Transparent.png"><b>Opus</b>Solutions</div></div>
+ <div class="address">
+ <svg viewBox="0 0 24 24"><path d="M20 12H4L11 5M4 12L11 19"/></svg>
+ <svg viewBox="0 0 24 24" style="opacity:.42"><path d="M4 12H20L13 5M20 12L13 19"/></svg>
+ <svg viewBox="0 0 24 24"><path d="M20 10A8.4 8.4 0 1 0 20 15M20 4V10H14"/></svg>
+ <div class="url"><svg viewBox="0 0 24 24"><path d="M3 7H7M13 7H21M3 17H11M17 17H21"/><circle cx="10" cy="7" r="3"/><circle cx="14" cy="17" r="3"/></svg><span>127.0.0.1:5173</span><svg viewBox="0 0 24 24"><path d="M12 2L15 9L22 10L17 15L18 22L12 18L6 22L7 15L2 10L9 9Z"/></svg></div>
+ <svg viewBox="0 0 24 24"><path d="M4 4H9A3 3 0 0 1 15 4H20V10A3 3 0 0 1 20 16V21H4V16A3 3 0 0 0 4 10Z"/></svg>
+ <svg viewBox="0 0 24 24"><path stroke-width="4" d="M12 4v.1M12 12v.1M12 20v.1"/></svg>
+ </div>
+ <iframe src="/"></iframe>
+</div>
+<div id="ring"></div>
+<svg id="pointer" viewBox="0 0 36 36"><defs><linearGradient id="mat" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#3f4550"/><stop offset="1" stop-color="#080a10"/></linearGradient></defs>
+<path stroke="white" stroke-width="2.3" fill="url(#mat)" d="M2.2 5.2Q1.7 1.1 5.8 2.7L31 16Q34.6 18.4 30.4 19.6L19.2 22Q17.2 22.4 16 24L10 32Q7.6 35 6.9 31Z"/></svg>
+<script src="/desk-driver.js"></script>
+
