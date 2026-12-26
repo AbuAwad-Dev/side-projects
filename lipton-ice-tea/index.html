@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#ed7300" />
+    <title>ليبتون آيس تي | غيّر النكهة. غيّر الجوّ.</title>
+    <link rel="icon" href="/logo.webp" />
+    <link rel="preload" as="image" href="/w0.webp" />
+    <link rel="preload" as="image" href="/p0.webp" />
+  </head>
+  <body>
+    <main id="film">
+      <div class="stage">
+        <div class="backdrop"></div>
+        <div class="fallback"><img src="/p0.webp" alt="" /></div>
+        <div id="mount"></div>
+        <div
+          id="drag"
+          role="slider"
+          tabindex="0"
+          aria-label="دوّر العبوة بالسحب أو بالأسهم"
+          aria-valuemin="-22"
+          aria-valuemax="22"
+          aria-valuenow="0"
+        ></div>
+        <div class="progress"></div>
+        <header>
+          <button class="brand" data-go="0" aria-label="الرئيسية">
+            <img src="/logo.webp" alt="Lipton" />
+          </button>
+          <nav>
+            <button data-go="0" class="active">الرئيسية</button
+            ><button data-open>النكهات</button
+            ><button data-go=".22">رحلة الانتعاش</button
+            ><button data-go="1">المجموعة</button>
+          </nav>
+          <div class="utility">
+            <button
+              class="watch circle"
+              aria-label="شاهد إعلان الخوخ"
+              title="شاهد إعلان الخوخ"
+            >
+              <i data-icon="play"></i></button
+            ><button class="quiz pill" data-quiz>
+              <i data-icon="sparkles"></i>وش نكهة مزاجك؟
+            </button>
+          </div>
+          <button class="menu circle" data-open aria-label="كل النكهات">
+            <i data-icon="grid"></i>
+          </button>
+        </header>
+        <section id="intro">
+          <div class="copy">
+            <span class="eyebrow" dir="ltr">LIPTON ICE TEA</span>
+            <h1>غيّر النكهة.<br /><em>غيّر الجوّ.</em></h1>
+            <div class="name" aria-live="polite">
+              <strong>الخوخ</strong><span lang="en" dir="ltr">Peach</span>
+            </div>
+            <p>خوخ ذهبي ونسمة شاي باردة في عزّ الظهر.</p>
+            <div id="swatches"></div>
+          </div>
+          <div class="arrows" dir="ltr">
+            <button class="circle" data-step="1" aria-label="النكهة التالية">
+              <i data-icon="left"></i></button
+            ><button class="circle" data-step="-1" aria-label="النكهة السابقة">
+              <i data-icon="right"></i></button
+            ><span id="count"></span>
+          </div>
+          <button class="scroll" data-go=".22">
+            <i data-icon="down"></i>مرّر لاكتشاف الرحلة
+          </button>
+          <button class="all" data-open>
+            <i data-icon="grid"></i>كل النكهات
+          </button>
+        </section>
+        <section id="story" hidden>
+          <h2></h2>
+          <p></p>
+        </section>
+        <section id="finale" hidden>
+          <h2>وش نكهتك اليوم؟</h2>
+          <div id="lineup"></div>
+          <button class="pill" data-open>
+            استكشف كل النكهات<i data-icon="left"></i>
+          </button>
+        </section>
+        <button
+          class="back circle"
+          data-go="0"
+          aria-label="العودة للبداية"
+          hidden
+        >
+          <i data-icon="up"></i>
+        </button>
+        <div id="toast" role="status"></div>
+      </div>
+    </main>
+    <dialog id="catalog" aria-labelledby="exploreTitle">
+      <button class="close circle" aria-label="إغلاق">
+        <i data-icon="close"></i>
+      </button>
+      <h2 id="exploreTitle">عالم النكهات</h2>
+      <div class="filters"></div>
+      <div class="orbit" dir="ltr">
+        <button class="circle" data-turn="1" aria-label="التالي">
+          <i data-icon="left"></i>
+        </button>
+        <div class="rail"></div>
+        <button class="circle" data-turn="-1" aria-label="السابق">
+          <i data-icon="right"></i>
+        </button>
+      </div>
+      <div class="picked" aria-live="polite"></div>
+      <div class="actions">
+        <select aria-label="اختر نكهة"></select
+        ><button class="pill" id="choose">
+          ادخل عالمها<i data-icon="left"></i>
+        </button>
+      </div>
+    </dialog>
+    <dialog id="movie" aria-label="إعلان ليبتون آيس تي">
+      <button class="close circle" aria-label="إغلاق">
+        <i data-icon="close"></i></button
+      ><video
+        controls
+        loop
+        playsinline
+        muted
+        preload="none"
+        src="./film.mp4"
+      ></video>
+    </dialog>
+    <dialog id="quiz" aria-labelledby="question">
+      <button class="close circle" aria-label="إغلاق">
+        <i data-icon="close"></i>
+      </button>
+      <div id="quizBody"></div>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

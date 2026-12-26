@@ -1,0 +1,874 @@
+[
+  {
+    "id": 0,
+    "ar": "الخوخ",
+    "en": "Peach",
+    "world": 0,
+    "fruits": [
+      0,
+      1
+    ],
+    "description": "خوخ ذهبي ونسمة شاي باردة في عزّ الظهر.",
+    "market": "sa",
+    "groups": [],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/sys-master-root/hcc/hc6/9020375629854/60939_main.jpg",
+    "color": "#fc7f09",
+    "bright": false
+  },
+  {
+    "id": 1,
+    "ar": "الليمون",
+    "en": "Lemon",
+    "world": 1,
+    "fruits": [
+      2
+    ],
+    "description": "حموضة الليمون توقظ أول رشفة.",
+    "market": "sa",
+    "groups": [],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/sys-master-root/h12/hb6/48767723569182/60935_main.jpg",
+    "color": "#fccb15",
+    "bright": true
+  },
+  {
+    "id": 2,
+    "ar": "الفواكه الحمراء",
+    "en": "Red Fruits",
+    "world": 2,
+    "fruits": [
+      4,
+      15
+    ],
+    "description": "توت أحمر بطعم غني ولون جريء.",
+    "market": "sa",
+    "groups": [],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/sys-master-root/h40/h6f/48767721340958/465255_main.jpg",
+    "color": "#e11852",
+    "bright": false
+  },
+  {
+    "id": 3,
+    "ar": "اللايم والنعناع",
+    "en": "Mint Lime",
+    "world": 3,
+    "fruits": [
+      3,
+      9
+    ],
+    "description": "حموضة اللايم تتبعها برودة النعناع.",
+    "market": "sa",
+    "groups": [
+      "green"
+    ],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/sys-master-root/h8d/hfc/51636554006558/646043_main.jpg",
+    "color": "#39d5b1",
+    "bright": false
+  },
+  {
+    "id": 4,
+    "ar": "الخوخ بدون سكر",
+    "en": "Peach Zero Sugar",
+    "world": 13,
+    "fruits": [
+      1,
+      0
+    ],
+    "description": "نفس مزاج الخوخ الصيفي، بدون سكر.",
+    "market": "sa",
+    "groups": [
+      "zero"
+    ],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/sys-master-root/h1e/hc3/15507731185694/663860_main.jpg",
+    "color": "#fac2aa",
+    "bright": true
+  },
+  {
+    "id": 5,
+    "ar": "الفواكه الحمراء بدون سكر",
+    "en": "Red Fruits Zero Sugar",
+    "world": 14,
+    "fruits": [
+      15,
+      4
+    ],
+    "description": "طعم توتي جريء، بدون سكر.",
+    "market": "sa",
+    "groups": [
+      "zero"
+    ],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/sys-master-root/hbc/h94/48767726944286/698245_main.jpg",
+    "color": "#cf1858",
+    "bright": false
+  },
+  {
+    "id": 6,
+    "ar": "مانجو تانجو بدون سكر",
+    "en": "Mango Tango Zero Sugar",
+    "world": 15,
+    "fruits": [
+      6
+    ],
+    "description": "مانجو استوائية بدون سكر في إصدار محدود.",
+    "market": "sa",
+    "groups": [
+      "zero",
+      "special"
+    ],
+    "bottle": false,
+    "source": "https://cdn.mafrservices.com/pim-content/SAU/media/product/753886/1759829080/753886_main.jpg",
+    "color": "#74850e",
+    "bright": false
+  },
+  {
+    "id": 7,
+    "ar": "المانجو",
+    "en": "Mango",
+    "world": 4,
+    "fruits": [
+      6
+    ],
+    "description": "طعم المانجو الناضج في شاي بارد.",
+    "market": "gb",
+    "groups": [],
+    "bottle": true,
+    "source": "https://www.bestwaywholesale.co.uk/img/products/T913/1000/3/4062139015283.jpg",
+    "color": "#fa8d02",
+    "bright": false
+  },
+  {
+    "id": 8,
+    "ar": "توت العلّيق",
+    "en": "Raspberry",
+    "world": 16,
+    "fruits": [
+      4
+    ],
+    "description": "بين الحلا والحموضة، توت العلّيق يكملها.",
+    "market": "gb",
+    "groups": [],
+    "bottle": true,
+    "source": "https://reducedtoclearonline.co.nz/cdn/shop/files/LIPTON_RASPBERRY_ICE_TEA_500ml.webp?v=1759109854&width=533",
+    "color": "#84011e",
+    "bright": false
+  },
+  {
+    "id": 9,
+    "ar": "مانجو وباشن فروت",
+    "en": "Mango Passion Fruit",
+    "world": 17,
+    "fruits": [
+      6,
+      14
+    ],
+    "description": "حلا المانجو مع لمسة باشن فروت حامضة.",
+    "market": "de",
+    "groups": [],
+    "bottle": true,
+    "source": "https://www.gosupps.com/media/catalog/product/cache/25/image/1500x/040ec09b1e35df139433887a97daa66f/6/1/61nFcJCjZ-L._SL1500_.jpg",
+    "color": "#89048e",
+    "bright": false
+  },
+  {
+    "id": 10,
+    "ar": "الفراولة",
+    "en": "Strawberry",
+    "world": 10,
+    "fruits": [
+      5
+    ],
+    "description": "فراولة صيفية تخلي الرشفة أخف.",
+    "market": "de",
+    "groups": [],
+    "bottle": true,
+    "source": "https://a.allegroimg.com/original/11afd2/4d472cc94538b9b221c367a0971a/Lipton-Ice-Tea-Erdbeere-Herbata-Mrozona-Truskawki-obnizony-Cukier-1-25l-z",
+    "color": "#ec3f44",
+    "bright": false
+  },
+  {
+    "id": 11,
+    "ar": "ليمون ولايم",
+    "en": "Lemon Lime",
+    "world": 18,
+    "fruits": [
+      3,
+      2
+    ],
+    "description": "ليمون أصفر ولايم أخضر، حموضة بطعمين.",
+    "market": "fr",
+    "groups": [],
+    "bottle": true,
+    "source": "https://cdn.auchan.fr/media/P020000000002MRPRIMARY_2048x2048/B2CD/",
+    "color": "#c5e403",
+    "bright": true
+  },
+  {
+    "id": 12,
+    "ar": "الخوخ الأبيض",
+    "en": "White Peach",
+    "world": 7,
+    "fruits": [
+      1
+    ],
+    "description": "نكهة خوخ أبيض رقيقة مع الشاي الأخضر.",
+    "market": "fr",
+    "groups": [
+      "green"
+    ],
+    "bottle": true,
+    "source": "https://static1.chronodrive.com/img/PM/Z/0/60/0Z_193160.jpg",
+    "color": "#fb9699",
+    "bright": false
+  },
+  {
+    "id": 13,
+    "ar": "استوائي",
+    "en": "Tropical",
+    "world": 8,
+    "fruits": [
+      14,
+      6
+    ],
+    "description": "طعم فواكه يودّيك لشاطئ بعيد.",
+    "market": "fr",
+    "groups": [],
+    "bottle": true,
+    "source": "https://cdn.auchan.fr/media/S01000000041RAHPRIMARY_0x0/B2CD/?fit=pad&format=rw&height=2048&quality=75&width=2048",
+    "color": "#35d3dc",
+    "bright": true
+  },
+  {
+    "id": 14,
+    "ar": "البطيخ والنعناع",
+    "en": "Watermelon Mint",
+    "world": 19,
+    "fruits": [
+      7,
+      9
+    ],
+    "description": "بطيخ بارد ونهاية بنكهة النعناع.",
+    "market": "fr",
+    "groups": [],
+    "bottle": false,
+    "source": "https://www.alphaprix.com/39671-superlarge_default/lipton-ice-tea-pasteque-menthe-boite-33cl.jpg",
+    "color": "#fb6075",
+    "bright": false
+  },
+  {
+    "id": 15,
+    "ar": "البرتقال والمانجو",
+    "en": "Orange Mango",
+    "world": 11,
+    "fruits": [
+      12,
+      6
+    ],
+    "description": "عصارة البرتقال مع حلا المانجو.",
+    "market": "pt",
+    "groups": [],
+    "bottle": false,
+    "source": "https://1211101917.rsc.cdn77.org/temp/1781193659_e2340ce6ef3ec1fef1cc188acb897b4b.jpg",
+    "color": "#07e7e0",
+    "bright": true
+  },
+  {
+    "id": 16,
+    "ar": "مانجو وفواكه استوائية",
+    "en": "Mango Exotic Fruits",
+    "world": 20,
+    "fruits": [
+      6,
+      14
+    ],
+    "description": "مانجو بطابع استوائي من تركيا.",
+    "market": "tr",
+    "groups": [],
+    "bottle": false,
+    "source": "https://images.migrosone.com/sanalmarket/product/08050095/08050095-fa21b9-1650x1650.jpg",
+    "color": "#feb802",
+    "bright": true
+  },
+  {
+    "id": 17,
+    "ar": "الحمضيات",
+    "en": "Citrus",
+    "world": 21,
+    "fruits": [
+      2,
+      12
+    ],
+    "description": "مذاق شاي أخضر بلمسة حمضيات.",
+    "market": "fr",
+    "groups": [
+      "green"
+    ],
+    "bottle": true,
+    "source": "https://lafamilleatable.com/cdn/shop/files/03168930170723_H1N1_s01.jpg?v=1757535370",
+    "color": "#508c00",
+    "bright": false
+  },
+  {
+    "id": 18,
+    "ar": "الليمون بدون سكر",
+    "en": "Lemon Zero Sugar",
+    "world": 22,
+    "fruits": [
+      2
+    ],
+    "description": "ليمون لاذع ونهاية خفيفة بدون سكر.",
+    "market": "fr",
+    "groups": [
+      "zero"
+    ],
+    "bottle": true,
+    "source": "https://www.proxidispro.com/cdn/shop/files/gdfg_f94d5a04-9dc5-42a7-bf6f-6122ec7fecfb.jpg?v=1751147075&width=600",
+    "color": "#017cd8",
+    "bright": false
+  },
+  {
+    "id": 19,
+    "ar": "المانجو بدون سكر",
+    "en": "Mango Zero Sugar",
+    "world": 23,
+    "fruits": [
+      6
+    ],
+    "description": "المانجو على الطريقة البرتغالية، بدون سكر.",
+    "market": "pt",
+    "groups": [
+      "zero"
+    ],
+    "bottle": true,
+    "source": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw81cbe0d1/images/col/772/7726000-frente.jpg?sh=2000&sw=2000",
+    "color": "#2bd2e2",
+    "bright": false
+  },
+  {
+    "id": 20,
+    "ar": "الشاي الأخضر",
+    "en": "Green Tea",
+    "world": 5,
+    "fruits": [
+      8
+    ],
+    "description": "نكهة هادئة تناسب لحظة روقان.",
+    "market": "nl",
+    "groups": [
+      "green"
+    ],
+    "bottle": true,
+    "source": "https://cmgroup.com.pl/catalog/lipton-ice-tea-green-original-500ml.jpg",
+    "color": "#346a1b",
+    "bright": false
+  },
+  {
+    "id": 21,
+    "ar": "شاي أخضر بالحمضيات",
+    "en": "Green Tea Citrus",
+    "world": 24,
+    "fruits": [
+      2,
+      3
+    ],
+    "description": "انتعاش الحمضيات مع نعومة الشاي الأخضر.",
+    "market": "us",
+    "groups": [
+      "green"
+    ],
+    "bottle": true,
+    "source": "https://i5.walmartimages.com/seo/Lipton-Green-Tea-Citrus-Iced-Tea-20-Fl-Oz_61e97104-d7f6-4497-8569-36fa2e4f7024.a3ccb35d82834463cd3aeca6d52b954d.jpeg",
+    "color": "#4b9000",
+    "bright": false
+  },
+  {
+    "id": 22,
+    "ar": "شاي أخضر بالحمضيات دايت",
+    "en": "Diet Green Tea Citrus",
+    "world": 25,
+    "fruits": [
+      2,
+      12
+    ],
+    "description": "لمسة حمضيات بنسخة دايت.",
+    "market": "us",
+    "groups": [
+      "green",
+      "diet"
+    ],
+    "bottle": true,
+    "source": "https://images.gotoliquorstore.com/product/1000063315/07a589fc-970c-426e-a2fd-c140901a75f6_510_m.jpg",
+    "color": "#08420f",
+    "bright": false
+  },
+  {
+    "id": 23,
+    "ar": "شاي أخضر بالتوت دايت",
+    "en": "Diet Green Tea Mixed Berry",
+    "world": 26,
+    "fruits": [
+      4,
+      15
+    ],
+    "description": "مزيج التوت والشاي الأخضر بنسخة دايت.",
+    "market": "us",
+    "groups": [
+      "green",
+      "diet"
+    ],
+    "bottle": true,
+    "source": "https://dev2.pepsicopartners.com/medias/1-HYK-57720-en.jpeg-300Wx300H?context=bWFzdGVyfHJvb3R8MjI0NjJ8aW1hZ2UvanBlZ3xhR013TDJnME5TODVOVFEzTmpjME5qUTROakEyTHpFdFNGbExMVFUzTnpJd1gyVnVMbXB3WldkZk16QXdWM2d6TURCSXwzMGExZGYwYjQ3NjU3ODg1NmQ5YWQ0MjdjNzE5MDYwZDQ3YTNmYjRhZDBmOTI2YTVkMDZiZTdiZTJiMTAxYTVj",
+    "color": "#680578",
+    "bright": false
+  },
+  {
+    "id": 24,
+    "ar": "أناناس ومانجو دايت",
+    "en": "Diet Green Tea Pineapple Mango",
+    "world": 27,
+    "fruits": [
+      13,
+      6
+    ],
+    "description": "شاي أخضر بطعم الأناناس والمانجو.",
+    "market": "us",
+    "groups": [
+      "green",
+      "diet"
+    ],
+    "bottle": true,
+    "source": "https://www.instacart.com/image-server/1200x1200/www.instacart.com/assets/domains/product-image/file/large_a8adb68d-699d-403d-9efd-71ba971ead69.png",
+    "color": "#d0e501",
+    "bright": true
+  },
+  {
+    "id": 25,
+    "ar": "شاي أبيض بتوت العلّيق",
+    "en": "White Tea Raspberry",
+    "world": 28,
+    "fruits": [
+      4
+    ],
+    "description": "شاي أبيض ناعم مع نكهة توت واضحة.",
+    "market": "us",
+    "groups": [
+      "white"
+    ],
+    "bottle": true,
+    "source": "https://s7d1.scene7.com/is/image/dolgen/dg-01707401-3",
+    "color": "#fc96b4",
+    "bright": false
+  },
+  {
+    "id": 26,
+    "ar": "هاف آند هاف",
+    "en": "Half & Half",
+    "world": 29,
+    "fruits": [
+      2
+    ],
+    "description": "نصفها ليمونادة ونصفها شاي مثلج.",
+    "market": "us",
+    "groups": [
+      "lemonade"
+    ],
+    "bottle": true,
+    "source": "https://i5.walmartimages.com/asr/e61cc473-1951-4809-a621-cdd9c9015592.3643386b1a95c9ea24d89c02ab7b64ee.jpeg",
+    "color": "#f59b00",
+    "bright": false
+  },
+  {
+    "id": 27,
+    "ar": "ليمونادة الفراولة",
+    "en": "Strawberry Lemonade",
+    "world": 30,
+    "fruits": [
+      5,
+      2
+    ],
+    "description": "حلا الفراولة يعدّل حموضة الليمونادة.",
+    "market": "us",
+    "groups": [
+      "lemonade"
+    ],
+    "bottle": false,
+    "source": "https://i5.walmartimages.com/asr/af339d04-c576-4a64-8341-5b2aaea02f51.ccd303d258c588dfad5a28c00feaaea5.jpeg",
+    "color": "#fb477b",
+    "bright": false
+  },
+  {
+    "id": 28,
+    "ar": "ليمونادة الأناناس والمانجو",
+    "en": "Pineapple Mango Lemonade",
+    "world": 31,
+    "fruits": [
+      13,
+      6
+    ],
+    "description": "ليمونادة بروح الجزر الاستوائية.",
+    "market": "us",
+    "groups": [
+      "lemonade"
+    ],
+    "bottle": false,
+    "source": "https://images.cdn.retail.brookshires.com/zoom/d9aa7dfd-f89a-4bfc-8406-8033bc396ed7.jpeg",
+    "color": "#fa6403",
+    "bright": false
+  },
+  {
+    "id": 29,
+    "ar": "ليمونادة الخوخ والباشن فروت",
+    "en": "Peach Passion Fruit Lemonade",
+    "world": 32,
+    "fruits": [
+      1,
+      14
+    ],
+    "description": "خوخ وباشن فروت في رشفة ليمونادة.",
+    "market": "us",
+    "groups": [
+      "lemonade"
+    ],
+    "bottle": false,
+    "source": "https://fa74d61d848a20b729bb-0251b36b713060ab3e0e8321940e01ff.ssl.cf2.rackcdn.com/375a9ae9-273b-46f3-a455-59ef8ce6308b_large.jpg",
+    "color": "#690492",
+    "bright": false
+  },
+  {
+    "id": 30,
+    "ar": "الشاي المثلج المحلّى",
+    "en": "Iced Sweet Tea",
+    "world": 33,
+    "fruits": [
+      8
+    ],
+    "description": "شاي مثلج على الذوق الأمريكي الكلاسيكي.",
+    "market": "us",
+    "groups": [],
+    "bottle": true,
+    "source": "https://s7d1.scene7.com/is/image/dolgen/dg-41023501-5",
+    "color": "#0288f0",
+    "bright": false
+  },
+  {
+    "id": 31,
+    "ar": "شاي الخوخ دايت",
+    "en": "Diet Iced Tea Peach",
+    "world": 34,
+    "fruits": [
+      0,
+      1
+    ],
+    "description": "طعم الخوخ المثلج بإصدار دايت.",
+    "market": "us",
+    "groups": [
+      "diet"
+    ],
+    "bottle": true,
+    "source": "https://www.instacart.com/assets/domains/product-image/file/large_54ab5f50-cbdf-4a37-a31c-ca34f55adca9.png",
+    "color": "#fd7b1d",
+    "bright": false
+  },
+  {
+    "id": 32,
+    "ar": "الفوّار الأصلي",
+    "en": "Sparkling Original",
+    "world": 9,
+    "fruits": [
+      2
+    ],
+    "description": "فقاعات خفيفة في كل رشفة من الفوّار الأصلي.",
+    "market": "de",
+    "groups": [
+      "sparkling"
+    ],
+    "bottle": false,
+    "source": "https://images.ctfassets.net/s0lodsnpsezb/432849_M/af107a4005d8b0b35b34c1594c18945b/432849.png",
+    "color": "#016fe8",
+    "bright": false
+  },
+  {
+    "id": 33,
+    "ar": "فوّار بدون سكر",
+    "en": "Sparkling Zero",
+    "world": 35,
+    "fruits": [
+      2
+    ],
+    "description": "فوّار بنكهة الليمون، بدون سكر.",
+    "market": "de",
+    "groups": [
+      "sparkling",
+      "zero"
+    ],
+    "bottle": false,
+    "source": "https://www.lebensmittel-sonderposten.de/media/19/30/76/1731922165/lipton_sparkling_zitrone_zero_330ml.jpg?ts=1731922165",
+    "color": "#019ffc",
+    "bright": false
+  },
+  {
+    "id": 34,
+    "ar": "الخوخ الفوّار",
+    "en": "Sparkling Peach",
+    "world": 36,
+    "fruits": [
+      1,
+      0
+    ],
+    "description": "خوخ صيفي وفرقعة فقاعات.",
+    "market": "de",
+    "groups": [
+      "sparkling"
+    ],
+    "bottle": false,
+    "source": "https://www.foodpaket.de/cdn/shop/files/Kopie-von-Lipton-Ice-Tea-Zitrone-Sparkling-Zero-0_33l-Lipton-42327415.jpg",
+    "color": "#fb5d3b",
+    "bright": false
+  },
+  {
+    "id": 35,
+    "ar": "ليمون ولايم فوّار",
+    "en": "Sparkling Lemon Lime",
+    "world": 37,
+    "fruits": [
+      2,
+      3
+    ],
+    "description": "ليمون ولايم مع فقاعات باردة.",
+    "market": "fr",
+    "groups": [
+      "sparkling"
+    ],
+    "bottle": false,
+    "source": "https://www.clicmarket.fr/5649-home_default/24-canettes-lipton-ice-tea-petillant-citron-et-citron-vert-24-x-33-cl.jpg",
+    "color": "#002bd4",
+    "bright": false
+  },
+  {
+    "id": 36,
+    "ar": "استوائي فوّار",
+    "en": "Sparkling Tropical",
+    "world": 38,
+    "fruits": [
+      13,
+      6
+    ],
+    "description": "فواكه استوائية بطابع فوّار.",
+    "market": "tr",
+    "groups": [
+      "sparkling"
+    ],
+    "bottle": false,
+    "source": "https://images.migrosone.com/sanalmarket/product/08030131/08030131_1-e02190-1650x1650.jpg",
+    "color": "#590297",
+    "bright": false
+  },
+  {
+    "id": 37,
+    "ar": "ليمون ويوزو فوّار",
+    "en": "Sparkling Lemon & Yuzu",
+    "world": 39,
+    "fruits": [
+      2
+    ],
+    "description": "ليمون ويوزو وفقاعات بطعم حمضي.",
+    "market": "tr",
+    "groups": [
+      "sparkling"
+    ],
+    "bottle": false,
+    "source": "https://coffeehubeg.com/cdn/shop/files/LiptonSparklingIceTeaLemon_Yuzu_330ml-1.png?v=1783595279",
+    "color": "#0078e9",
+    "bright": false
+  },
+  {
+    "id": 38,
+    "ar": "ليبتونيك",
+    "en": "Liptonic",
+    "world": 40,
+    "fruits": [
+      8
+    ],
+    "description": "فوّار فرنسي بطابع ليبتونيك الأصلي.",
+    "market": "fr",
+    "groups": [
+      "sparkling"
+    ],
+    "bottle": false,
+    "source": "https://www.cash-alimentaire.com/11772-large_default/liptonic-canette-case.jpg",
+    "color": "#001c55",
+    "bright": false
+  },
+  {
+    "id": 39,
+    "ar": "بينك خوخ بارادايس",
+    "en": "Pink Ice Tea Peach Paradise",
+    "world": 12,
+    "fruits": [
+      0,
+      1
+    ],
+    "description": "عالم وردي بطعم الخوخ.",
+    "market": "de",
+    "groups": [
+      "special"
+    ],
+    "bottle": true,
+    "source": "https://produkttests.rewe.de/_next/image?q=75&url=https%3A%2F%2Fprodukttester-plattform-prod.s3.amazonaws.com%2Fmedia%2Fpublic%2Fcampaign_images%2Fa034ef1989c54f54acc05777e3754f8a.png&w=2048",
+    "color": "#ad0154",
+    "bright": false
+  },
+  {
+    "id": 40,
+    "ar": "بينك فراولة سويرل",
+    "en": "Pink Ice Tea Strawberry Swirl",
+    "world": 41,
+    "fruits": [
+      5
+    ],
+    "description": "دوّامة فراولة في شاي وردي بارد.",
+    "market": "de",
+    "groups": [
+      "special"
+    ],
+    "bottle": true,
+    "source": "https://produkttests.rewe.de/_next/image?q=75&url=https%3A%2F%2Fprodukttester-plattform-prod.s3.amazonaws.com%2Fmedia%2Fpublic%2Fcampaign_images%2Fa034ef1989c54f54acc05777e3754f8a.png&w=2048",
+    "color": "#fd6ea6",
+    "bright": false
+  },
+  {
+    "id": 41,
+    "ar": "بينك بطيخ ويفز",
+    "en": "Pink Ice Tea Watermelon Waves",
+    "world": 42,
+    "fruits": [
+      7
+    ],
+    "description": "موجة بطيخ باردة من مجموعة بينك.",
+    "market": "de",
+    "groups": [
+      "special"
+    ],
+    "bottle": true,
+    "source": "https://produkttests.rewe.de/_next/image?q=75&url=https%3A%2F%2Fprodukttester-plattform-prod.s3.amazonaws.com%2Fmedia%2Fpublic%2Fcampaign_images%2Fa034ef1989c54f54acc05777e3754f8a.png&w=2048",
+    "color": "#de026e",
+    "bright": false
+  },
+  {
+    "id": 42,
+    "ar": "البطيخ",
+    "en": "Watermelon",
+    "world": 6,
+    "fruits": [
+      7
+    ],
+    "description": "نكهة البطيخ الصيفية من تركيا.",
+    "market": "tr",
+    "groups": [],
+    "bottle": false,
+    "source": "https://londongrocery.net/cdn/shop/files/LIP11_600x.jpg?v=1744739172",
+    "color": "#f56d93",
+    "bright": false
+  },
+  {
+    "id": 43,
+    "ar": "شاي أخضر بالليمون",
+    "en": "Green Tea Lemon",
+    "world": 43,
+    "fruits": [
+      2,
+      8
+    ],
+    "description": "رشفة ليمون مع شاي أخضر مثلج.",
+    "market": "tr",
+    "groups": [
+      "green"
+    ],
+    "bottle": false,
+    "source": "https://images.migrosone.com/sanalmarket/product/08050090/08050090-bef6cc-1650x1650.jpg",
+    "color": "#429700",
+    "bright": false
+  },
+  {
+    "id": 44,
+    "ar": "شاي أخضر بدون سكر",
+    "en": "Green Tea Zero",
+    "world": 44,
+    "fruits": [
+      8
+    ],
+    "description": "صفاء الشاي الأخضر بدون سكر.",
+    "market": "nl",
+    "groups": [
+      "green",
+      "zero"
+    ],
+    "bottle": true,
+    "source": "https://images.ctfassets.net/s0lodsnpsezb/487587_M/fc2643c285fcd0f2bb9e240c4c3c4443/487587.png",
+    "color": "#06ac8b",
+    "bright": false
+  },
+  {
+    "id": 45,
+    "ar": "كومبوتشا فراولة ونعناع",
+    "en": "Kombucha Strawberry Mint",
+    "world": 45,
+    "fruits": [
+      5,
+      9
+    ],
+    "description": "فراولة ونعناع مع فوران خفيف.",
+    "market": "gb",
+    "groups": [
+      "sparkling",
+      "kombucha"
+    ],
+    "bottle": false,
+    "source": "https://cdn.shopify.com/s/files/1/0020/9417/0167/files/Poussin_2.png?v=1750429616",
+    "color": "#fc675b",
+    "bright": false
+  },
+  {
+    "id": 46,
+    "ar": "كومبوتشا توت العلّيق",
+    "en": "Kombucha Raspberry",
+    "world": 46,
+    "fruits": [
+      4
+    ],
+    "description": "توت العليق بنكهة الكومبوتشا الفوّارة.",
+    "market": "gb",
+    "groups": [
+      "sparkling",
+      "kombucha"
+    ],
+    "bottle": false,
+    "source": "https://osweetz.com/cdn/shop/files/Upsell10-2026-01-13T100659.118_1400x.png?v=1768316947",
+    "color": "#cd7fee",
+    "bright": false
+  },
+  {
+    "id": 47,
+    "ar": "كومبوتشا مانجو وباشن فروت",
+    "en": "Kombucha Mango Passion Fruit",
+    "world": 47,
+    "fruits": [
+      6,
+      14
+    ],
+    "description": "مانجو وباشن فروت مع فقاعات خفيفة.",
+    "market": "gb",
+    "groups": [
+      "sparkling",
+      "kombucha"
+    ],
+    "bottle": false,
+    "source": "https://www.atoz-catering.co.uk/files/uploaded/product_pictures/image/641a8f347761c0df2b5d7c8e46e8b135",
+    "color": "#fb8701",
+    "bright": false
+  }
+]
