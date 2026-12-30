@@ -1,0 +1,1 @@
+PASS 83 routes, 79 catalog photos, 218 distinct URLs checked for local responses, 724 map URL formats

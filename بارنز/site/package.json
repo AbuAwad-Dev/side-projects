@@ -1,0 +1,36 @@
+{
+  "name": "barns-clock",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "serve out -l 3497",
+    "test": "node tools/test.mjs",
+    "typecheck": "tsc --noEmit",
+    "motion": "node tools/motion.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "gsap": "3.15.1",
+    "lucide-react": "^1.96.0",
+    "@fontsource-variable/alexandria": "latest",
+    "@fontsource-variable/manrope": "latest",
+    "saudi-riyal-symbol": "^1.0.3"
+  },
+  "devDependencies": {
+    "remotion": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "@remotion/bundler": "4.0.552",
+    "@types/node": "^26",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^6.0.3",
+    "sharp": "^0.35.6",
+    "playwright": "^1.66.1",
+    "serve": "^14.2.8",
+    "prettier": "^3.10.3"
+  }
+}

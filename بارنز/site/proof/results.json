@@ -1,0 +1,85 @@
+{
+  "clock": [
+    [
+      1440,
+      0,
+      225,
+      "07:30",
+      "ص"
+    ],
+    [
+      1440,
+      0.3,
+      360,
+      "12:00",
+      "م"
+    ],
+    [
+      1440,
+      0.6666666666666666,
+      525,
+      "05:30",
+      "م"
+    ],
+    [
+      1440,
+      1,
+      675,
+      "10:30",
+      "م"
+    ],
+    [
+      390,
+      0,
+      225,
+      "07:30",
+      "ص"
+    ],
+    [
+      390,
+      0.3,
+      360,
+      "12:00",
+      "م"
+    ],
+    [
+      390,
+      0.6666666666666666,
+      525,
+      "05:30",
+      "م"
+    ],
+    [
+      390,
+      1,
+      675,
+      "10:30",
+      "م"
+    ]
+  ],
+  "functional": [
+    "1440 clock, reversible light, drag through 12, release, scroll, keys, resize, menu back",
+    "1440 filters, search, pour, variants, total, saved edits, delete, locale, branches, story, reduced motion",
+    "390 clock, reversible light, drag through 12, release, scroll, keys, resize, menu back",
+    "390 filters, search, pour, variants, total, saved edits, delete, locale, branches, story, reduced motion"
+  ],
+  "errors": [],
+  "performance": [
+    {
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1660 Ti (0x00002182) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "width": 1440,
+      "drawCalls": 64,
+      "frames": 60,
+      "rafHz": 165,
+      "p95ms": 6.2000000000000455
+    },
+    {
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1660 Ti (0x00002182) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "width": 390,
+      "drawCalls": 64,
+      "frames": 60,
+      "rafHz": 147.8,
+      "p95ms": 12.099999999999909
+    }
+  ]
+}

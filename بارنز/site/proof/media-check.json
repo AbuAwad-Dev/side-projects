@@ -1,0 +1,68 @@
+{
+  "public/media/mobile.mp4": {
+    "width": 900,
+    "height": 864,
+    "frames": 144,
+    "fps": 30.0
+  },
+  "public/media/mobile.webm": {
+    "width": 900,
+    "height": 864,
+    "frames": 144,
+    "fps": 30.0
+  },
+  "public/media/pour.mp4": {
+    "width": 1254,
+    "height": 1254,
+    "frames": 144,
+    "fps": 30.0
+  },
+  "public/media/pour.webm": {
+    "width": 1254,
+    "height": 1254,
+    "frames": 144,
+    "fps": 30.0
+  },
+  "proof/media/day.gif": {
+    "width": 640,
+    "height": 400,
+    "frames": 90,
+    "fps": 16.67
+  },
+  "proof/media/day.mp4": {
+    "width": 1440,
+    "height": 900,
+    "frames": 180,
+    "fps": 30.0
+  },
+  "proof/media/day.webm": {
+    "width": 1440,
+    "height": 900,
+    "frames": 180,
+    "fps": 30.0
+  },
+  "proof/media/lamp.gif": {
+    "width": 640,
+    "height": 400,
+    "frames": 53,
+    "fps": 16.67
+  },
+  "proof/media/lamp.mp4": {
+    "width": 1440,
+    "height": 900,
+    "frames": 105,
+    "fps": 30.0
+  },
+  "proof/media/lamp.webm": {
+    "width": 1440,
+    "height": 900,
+    "frames": 105,
+    "fps": 30.0
+  },
+  "proof/media/pour.gif": {
+    "width": 460,
+    "height": 460,
+    "frames": 72,
+    "fps": 16.67
+  }
+}

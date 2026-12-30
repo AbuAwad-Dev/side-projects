@@ -1,0 +1,713 @@
+[
+  {
+    "id": "118",
+    "cat": 0,
+    "ar": "أمريكانو",
+    "en": "Americano",
+    "desc": "قهوة الإسبريسو مع الماء الساخن.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417478.jpg",
+    "english": "Espresso topped up with hot water."
+  },
+  {
+    "id": "251",
+    "cat": 0,
+    "ar": "قهوة اليوم",
+    "en": "Coffee of the Day",
+    "desc": "قهوة مفلترة ساخنة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762421831.jpg",
+    "english": "Hot filter coffee."
+  },
+  {
+    "id": "63",
+    "cat": 0,
+    "ar": "لاتيه",
+    "en": "Latte",
+    "desc": "قهوة إسبرسو مع حليب كريمي وطبقة رقيقة من رغوة الحليب.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417531.jpg",
+    "english": "Espresso with creamy milk and a thin layer of foam."
+  },
+  {
+    "id": "119",
+    "cat": 0,
+    "ar": "قهوة سعودية",
+    "en": "Saudi Coffee",
+    "desc": "قهوة سعوديه تقليديه مع الهيل  المغلي في الماء.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417605.jpg",
+    "english": "Traditional Saudi coffee with cardamom."
+  },
+  {
+    "id": "120",
+    "cat": 0,
+    "ar": "ماكياتو",
+    "en": "Macchiato",
+    "desc": "قهوة اسبريسو مع القليل من رغوة الحليب في منتصف الكوب لتعزيز اللقطة الغنية المباشرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417708.jpg",
+    "english": "Espresso with a small spoonful of milk foam."
+  },
+  {
+    "id": "65",
+    "cat": 0,
+    "ar": "موكا",
+    "en": "Mocha",
+    "desc": "قهوة اسبريسو بنكهة الشوكولاتة مع حليب كريمي مغطى بمسحوق الكاكاو.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422275.jpg",
+    "english": "Chocolate, espresso and creamy milk."
+  },
+  {
+    "id": "121",
+    "cat": 0,
+    "ar": "إسبريسو",
+    "en": "Espresso",
+    "desc": "مشروب الإسبريسو هو قهوة قوية ومركزة. لها نكهة غنية وعميقة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422332.jpg",
+    "english": "A concentrated shot of coffee."
+  },
+  {
+    "id": "66",
+    "cat": 0,
+    "ar": "كابتشينو",
+    "en": "Cappuccino",
+    "desc": "قهوة إسبرسو مع حليب كريمي وطبقة سميكة من رغوة الحليب مغطاة بمسحوق الكاكاو.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422358.jpg",
+    "english": "Espresso with milk and a thick layer of foam."
+  },
+  {
+    "id": "122",
+    "cat": 0,
+    "ar": "سحلب",
+    "en": "Sahlab",
+    "desc": "سحلب فصل الشتاء، بنكهة الجوز ، مغطى بالقرفة بودرة الزنجبيل لتجربة عطرية.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422407.jpg",
+    "english": "Warm sahlab with walnut and cinnamon."
+  },
+  {
+    "id": "67",
+    "cat": 0,
+    "ar": "كراميل ماكياتو",
+    "en": "Caramel Macchiato",
+    "desc": "قهوة إسبريسو بنكهة الكراميل الغنية، مغطى بصلصة الكراميل.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417729.jpg",
+    "english": "Caramel espresso finished with caramel sauce."
+  },
+  {
+    "id": "68",
+    "cat": 0,
+    "ar": "سبانيش لاتيه",
+    "en": "Spanish Latte",
+    "desc": "قهوة الإسبريسو ممزوجه بالحليب الكريمي والحليب المحلى.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417564.jpg",
+    "english": "Espresso with milk and sweetened condensed milk."
+  },
+  {
+    "id": "113",
+    "cat": 0,
+    "ar": "كورتادو",
+    "en": "Cortado",
+    "desc": "مزيج متوازن من الإسبريسو والحليب المبخر، يقدم بنكهة غنية ومخملية",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422506.jpg",
+    "english": "A balance of espresso and steamed milk."
+  },
+  {
+    "id": "116",
+    "cat": 0,
+    "ar": "قهوة فرنسية",
+    "en": "French Coffee",
+    "desc": "قهوة عطريه مع مزيج من القهوة المطحونة ناعماً مع الكراميل ونكهة البندق وماء.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422590.jpg",
+    "english": "Aromatic, finely ground French coffee."
+  },
+  {
+    "id": "117",
+    "cat": 0,
+    "ar": "قهوة تركية",
+    "en": "Turkish Coffee",
+    "desc": "قهوة تقليدية مع قهوة فاخرة محمصة جيدًا يتم غليها في الماء ا لإضفاء نكهة القهوة الطبيعية.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422953.jpg",
+    "english": "Traditional finely ground coffee brewed in water."
+  },
+  {
+    "id": "115",
+    "cat": 0,
+    "ar": "شوكولاتة ساخنة بريميوم",
+    "en": "Hot Chocolate",
+    "desc": "شوكولاتة ساخنة فريدة مع الحليب الكريمي.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422664.jpg",
+    "english": "Rich hot chocolate made with creamy milk."
+  },
+  {
+    "id": "366",
+    "cat": 0,
+    "ar": "ماتشا لاتيه",
+    "en": "Matcha Latte",
+    "desc": "مشروب ساخن مصنوع من الحليب  بودرة الماتشا وصوص الشوكولاتة البيضاء.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422772.jpg",
+    "english": "A warm blend of matcha and milk."
+  },
+  {
+    "id": "365",
+    "cat": 0,
+    "ar": "فلات وايت",
+    "en": "Flat White",
+    "desc": "قهوة إسبرسو مع حليب كريمي بنسبة اقل من القهوة وطبقة سميكة من رغوة الحليب مغطاة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422820.jpg",
+    "english": "Espresso with a thin layer of steamed milk."
+  },
+  {
+    "id": "252",
+    "cat": 0,
+    "ar": "وايت موكا",
+    "en": "White Mocha",
+    "desc": "قهوة ساخنه تعتمد على الإسبريسو، مزيج متوازن من الإسبريسو والحليب الكريمي والشوكولاتة البيضا.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762422896.jpg",
+    "english": "Espresso with white chocolate."
+  },
+  {
+    "id": "253",
+    "cat": 0,
+    "ar": "بي بوكس",
+    "en": "b-Box",
+    "desc": "بوكس السفر بحجم 1 لتر: قهوة اليوم. قهوة سعودية",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762456371.jpg",
+    "english": "A one-litre coffee box for sharing."
+  },
+  {
+    "id": "58",
+    "cat": 1,
+    "ar": "موكا فرابيه",
+    "en": "Mocha Frappe",
+    "desc": "مشروب مثلج بقاعدة القهوة ممزوج بالحليب والشوكلاته البيضاء.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762424137.jpg",
+    "english": "Iced coffee blended with milk and chocolate."
+  },
+  {
+    "id": "61",
+    "cat": 1,
+    "ar": "لونج شوت -كلاسيك",
+    "en": "Long Shot Classic",
+    "desc": "مشروب بارد مخفوق بالثلج مع مزيج حلو وكريمي من الإسبريسو وكريمة الحليب، مخفوق معًا لتكوين رغوة ومذاق قهوة أنيق.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417143.jpg",
+    "english": "A sweet, creamy espresso drink shaken with ice."
+  },
+  {
+    "id": "123",
+    "cat": 1,
+    "ar": "سبانيش لاتيه بارد",
+    "en": "Iced Spanish Latte",
+    "desc": "مشروب مثلج من قهوة الإسبريسو الباردة ممزوج بالحليب العادي والحليب المحلى.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762424248.jpg",
+    "english": "Chilled espresso and sweet milk."
+  },
+  {
+    "id": "126",
+    "cat": 1,
+    "ar": "شوكولا فرابيه",
+    "en": "Chocolate Frappe",
+    "desc": "فرابيه بالشوكولاتة بقوام كريمي.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417212.jpg",
+    "english": "A creamy blended chocolate drink."
+  },
+  {
+    "id": "255",
+    "cat": 1,
+    "ar": "موهيتو",
+    "en": "Mojito",
+    "desc": "مشروب مثلج ممزوج بعصير الليمون والنعناع.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762424392.jpg",
+    "english": "Lemon juice and mint blended with ice."
+  },
+  {
+    "id": "257",
+    "cat": 1,
+    "ar": "آيس أمريكانو",
+    "en": "Iced Americano",
+    "desc": "مشروب قهوة مثلجة، مصنوع من قهوة الإسبريسو المثالية.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762417271.jpg",
+    "english": "Espresso over ice."
+  },
+  {
+    "id": "367",
+    "cat": 1,
+    "ar": "قهوة اليوم الباردة",
+    "en": "Iced Coffee of the Day",
+    "desc": "قهوة مفلترة باردة بتوازن مثالي من النكهات، تمنحك انتعاشًا غنيًا وقويًا.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762424572.jpg",
+    "english": "Chilled filter coffee."
+  },
+  {
+    "id": "368",
+    "cat": 1,
+    "ar": "آيس ماتشا لاتيه",
+    "en": "Iced Matcha Latte",
+    "desc": "مزيج منعش من شاي الماتشا الأخضر الفاخر والحليب البارد، يقدم مع الثلج",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762429204.jpg",
+    "english": "Green matcha with cold milk."
+  },
+  {
+    "id": "369",
+    "cat": 1,
+    "ar": "آيس فرنش",
+    "en": "Iced French",
+    "desc": "قهوة فرنسية باردة بطابع كريمي.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1763104482.jpg",
+    "english": "Creamy French coffee served cold."
+  },
+  {
+    "id": "372",
+    "cat": 1,
+    "ar": "بابل جام سباركلر",
+    "en": "Bubble Gum Sparkler",
+    "desc": "مشروب منعش يجمع بين طعم العلكة اللذيذ والمشروبات الغازية، مثالي للأيام الحارة",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762425569.jpg",
+    "english": "A sparkling drink with bubble gum flavour."
+  },
+  {
+    "id": "373",
+    "cat": 1,
+    "ar": "آيس شيكن تركي",
+    "en": "Ice Shaken Turkish",
+    "desc": "مشروب بارد بقاعدة من الحليب والقهوة التركي ممزوج بنكهات خاصة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762426007.jpg",
+    "english": "A chilled blend of Turkish coffee and milk."
+  },
+  {
+    "id": "374",
+    "cat": 1,
+    "ar": "آيس تي خوخ",
+    "en": "Ice Tea Peach",
+    "desc": "مشروب بارد مثلج بنكهة شاي الخوخ.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762426300.jpg",
+    "english": "Peach tea over ice."
+  },
+  {
+    "id": "375",
+    "cat": 1,
+    "ar": "آيس بيكان",
+    "en": "Iced Pecan",
+    "desc": "مشروب مثلج منعش بنكهة البيكان الغنية، يُخفق ليمنحك طعماً ناعماً ولذيذاً بنكهة المكسرات.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762426931.png",
+    "english": "A cold, whipped pecan drink."
+  },
+  {
+    "id": "376",
+    "cat": 1,
+    "ar": "آيس كراميل ماكياتو",
+    "en": "Iced Caramel Macchiato",
+    "desc": "مشروب إسبرسو مثلج منعش ممزوج بالحليب الكريمي ونكهة الكراميل الغنية.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762427933.jpg",
+    "english": "Iced espresso with milk and caramel."
+  },
+  {
+    "id": "377",
+    "cat": 1,
+    "ar": "آيس كرك",
+    "en": "Iced Karak",
+    "desc": "شاي كرك مثلج بالتوابل والحليب.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762429397.png",
+    "english": "Spiced karak tea with milk over ice."
+  },
+  {
+    "id": "398",
+    "cat": 1,
+    "ar": "آيس لاتيه",
+    "en": "Iced Latte",
+    "desc": "مشروب كلاسيكي بارد يجمع بين الإسبريسو الغني والحليب المبرد ليمنحك نكهة ناعمة ومتوازنة مع لمسة من الانتعاش المثالي في كل رشفة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762845686.jpg",
+    "english": "Espresso poured over cold milk and ice."
+  },
+  {
+    "id": "399",
+    "cat": 1,
+    "ar": "آيس ماتشا فراولة",
+    "en": "Iced Strawberry Matcha",
+    "desc": "مزيج فريد من الماتشا والفراولة المنعشة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762847785.jpeg",
+    "english": "Strawberry and matcha served cold."
+  },
+  {
+    "id": "400",
+    "cat": 1,
+    "ar": "آيس تي باشن فروت",
+    "en": "Iced Tea Passionfruit Medium",
+    "desc": "مشروب شاي بارد بنكهة فاكهة الباشن الاستوائية، يمنحك إحساساً بالانتعاش مع لمسة فاكهية حامضة متوازنة تفتح الحواس.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762861713.jpg",
+    "english": "Iced tea with passion fruit."
+  },
+  {
+    "id": "401",
+    "cat": 1,
+    "ar": "موكا كرشد",
+    "en": "Mocha Crushed",
+    "desc": "مشروب موكا بارد من ابتكار بارنز، يجمع بين نكهة القهوة الغنية والشوكولاتة الفاخرة بقوام مثلّج كريمي، ليمنحك تجربة انتعاش فريدة بطعم متوازن ولذيذ",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1763104844.jpg",
+    "english": "A crushed ice mocha."
+  },
+  {
+    "id": "402",
+    "cat": 1,
+    "ar": "شوكو كرشد",
+    "en": "Choco Crushed",
+    "desc": "مشروب شوكولاتة بارد من ابتكار بارنز، يشبه الشوكولاتة فرابيه بطابعه الغني وقوامه الكريمي المثلّج، يمنحك تجربة فريدة تجمع بين النكهة الفاخرة والانتعاش.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/1763105042.jpg",
+    "english": "A creamy iced chocolate blend."
+  },
+  {
+    "id": "127",
+    "cat": 2,
+    "ar": "شاي كرك",
+    "en": "Karak Tea",
+    "desc": "شاي كرك ساخن.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762418789.jpg",
+    "english": "Hot karak tea."
+  },
+  {
+    "id": "130",
+    "cat": 2,
+    "ar": "شاي أحمر",
+    "en": "Black tea",
+    "desc": "شاي أحمر ساخن.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762418846.jpg",
+    "english": "Hot black tea."
+  },
+  {
+    "id": "134",
+    "cat": 2,
+    "ar": "شاي مغربي",
+    "en": "Moroccan Tea",
+    "desc": "شاي مغربي.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762418868.jpg",
+    "english": "Moroccan tea."
+  },
+  {
+    "id": "69",
+    "cat": 3,
+    "ar": "دارك كوكيز",
+    "en": "Dark Cookies",
+    "desc": "كوكيز الشوكولاتة الغنية محشوة بقطع من الشوكولاتة الفاخرة للحصول على حلوى فاخرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762431647.jpg",
+    "english": "Chocolate cookies with chocolate chunks."
+  },
+  {
+    "id": "70",
+    "cat": 3,
+    "ar": "كلاسيك كوكيز",
+    "en": "Classic Cookies",
+    "desc": "كوكيز لذيذة بقوام زبدي ونكهة فانيليا ورقائق الشوكولاتة، مثالية لأي مناسبة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762431464.jpg",
+    "english": "Buttery vanilla cookies with chocolate chips."
+  },
+  {
+    "id": "110",
+    "cat": 3,
+    "ar": "مفن التوت",
+    "en": "Muffin Raspberry",
+    "desc": "مافن طري مليء بالتوت الأحمر العصاري، يقدم توازناً مثالياً بين الحلاوة والحموضة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762432249.jpg",
+    "english": "A soft muffin with raspberries."
+  },
+  {
+    "id": "112",
+    "cat": 3,
+    "ar": "مفن شوكولاتة",
+    "en": "Muffin Chocolate",
+    "desc": "مافن الشوكولاتة الغني والرطب، مليء بقطع الشوكولاتة للحصول على تجربة فاخرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762432380.jpg",
+    "english": "A moist muffin with chocolate chunks."
+  },
+  {
+    "id": "247",
+    "cat": 3,
+    "ar": "كيك انجليزي",
+    "en": "English Cake",
+    "desc": "كعكة ماربل كلاسيكية مع دوامات من الفانيليا والشوكولاتة، تخلق نمطاً رائعاً ومزيجاً مثالياً من النكهات.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762432576.jpg",
+    "english": "A classic vanilla and chocolate marble cake."
+  },
+  {
+    "id": "362",
+    "cat": 3,
+    "ar": "كرواسون سادة",
+    "en": "Croissant Plain",
+    "desc": "كرواسون سادة مع الزبدة الفاخرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/1762409262.jpg",
+    "english": "A flaky butter croissant."
+  },
+  {
+    "id": "363",
+    "cat": 3,
+    "ar": "كرواسون جبنة شيدر",
+    "en": "Croissant Cheddar",
+    "desc": "كرواسون بالزبدة محشو بجبنة الشيدر.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762434623.jpg",
+    "english": "A butter croissant filled with cheddar."
+  },
+  {
+    "id": "364",
+    "cat": 3,
+    "ar": "كرواسون جبنة بيضاء",
+    "en": "Croissant White Cheese",
+    "desc": "كرواسون جبنة بيضا مخبوز مع الزبدة الفاخرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762434445.jpg",
+    "english": "A butter croissant filled with white cheese."
+  },
+  {
+    "id": "380",
+    "cat": 3,
+    "ar": "سبيكالوس",
+    "en": "Speculoos",
+    "desc": "حلوى لذيذة تجمع بين نكهة مميزة وقوام الجبنة الكريمية. يتم تحضيره باستخدام بسكويت سبيكولوس الهشة والمقرمشة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762435412.jpg",
+    "english": "A speculoos dessert with cream cheese."
+  },
+  {
+    "id": "378",
+    "cat": 3,
+    "ar": "ميني كوكيز",
+    "en": "Mini Cookies",
+    "desc": "تشكيلة من الكوكيز الصغيرة بطعم الفانيليا والشوكولاتة، مثالية كوجبة خفيفة لذيذة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762434929.jpg",
+    "english": "Small chocolate and vanilla cookies."
+  },
+  {
+    "id": "72",
+    "cat": 3,
+    "ar": "ميني دونات بالسكر",
+    "en": "Mini Sugar Donuts",
+    "desc": "دونات صغيرة بحجم لقمة مع قوام خفيف وهش، مغطاة بطبقة من شيرة السكر الحلو للحصول على حلوى كلاسيكية.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1612271094.png",
+    "english": "Bite-sized sugar-coated donuts."
+  },
+  {
+    "id": "379",
+    "cat": 3,
+    "ar": "ميني براوني",
+    "en": "Mini Brownies",
+    "desc": "قطع براوني صغيرة بالشوكولاتة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762435069.jpg",
+    "english": "Bite-sized chocolate brownies."
+  },
+  {
+    "id": "386",
+    "cat": 3,
+    "ar": "ميني دونات شوكولاتة",
+    "en": "Chocolate Mini Donut",
+    "desc": "دونات صغيرة مغطاة بالشوكولاتة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762437250.jpg",
+    "english": "Mini chocolate donuts."
+  },
+  {
+    "id": "381",
+    "cat": 3,
+    "ar": "كيك ليمون انجليزي",
+    "en": "Lemon English Cake",
+    "desc": "كعكة خفيفة ومنعشة مع عصير الليمون الطازج وقشر الليمون، مغطاة بطبقة من كريمة الليمون اللاذعة للحصول على طعم منعش.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762435526.jpg",
+    "english": "A light cake with lemon juice and zest."
+  },
+  {
+    "id": "382",
+    "cat": 3,
+    "ar": "فرنش توست",
+    "en": "French Toast",
+    "desc": "شرائح فرنش توست.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1763107005.jpg",
+    "english": "French toast."
+  },
+  {
+    "id": "383",
+    "cat": 3,
+    "ar": "كراميل وافل",
+    "en": "Caramel Waffle",
+    "desc": "وافل بالكراميل.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762436919.png",
+    "english": "A waffle with caramel."
+  },
+  {
+    "id": "384",
+    "cat": 3,
+    "ar": "دونات قرفة",
+    "en": "Donut Cinna-Roll",
+    "desc": "دونات لذيذ مستوحى من لفائف القرفة الكلاسيكية، مغطاة بطبقة من ورشة من سكر القرفة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762436689.jpg",
+    "english": "A cinnamon roll inspired donut."
+  },
+  {
+    "id": "385",
+    "cat": 3,
+    "ar": "دونات نوتيلا",
+    "en": "Nutella Donut",
+    "desc": "دونات فاخرة محشوة بنوتيلا الكريمية، ومغطاة بطبقة من الشوكولاتة للحصول على حلوى إضافية فاخرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762436773.jpg",
+    "english": "A donut filled with creamy Nutella."
+  },
+  {
+    "id": "387",
+    "cat": 3,
+    "ar": "ساندوتش تركي وموزاريلا",
+    "en": "Mozzarella Turkey Sandwich",
+    "desc": "ساندويتش شهي مع شرائح الديك الرومي المدخن، جبنة الموزاريلا الكريمية، خس مقرمش، وطماطم طازجة، يقدم على خبز حرفي.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762446826.jpg",
+    "english": "Smoked turkey slices with mozzarella."
+  },
+  {
+    "id": "388",
+    "cat": 3,
+    "ar": "ساندوتش حلومي",
+    "en": "Halloumi Sandwich",
+    "desc": "ساندويتش جبنة حلوم مشوية مع رذاذ من زيت الزيتون، كل ذلك يقدم في خبز بيتا دافئ.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762447018.jpg",
+    "english": "Grilled halloumi with olive oil."
+  },
+  {
+    "id": "389",
+    "cat": 3,
+    "ar": "ماسترد تونا ساندوتش",
+    "en": "Mustard Tuna Sandwich",
+    "desc": "ساندويتش تونة كلاسيكي مصنوع من التونة المتقشرة الممزوجة بالخردل، ولمسة من الليمون، كل ذلك داخل خبز طازج.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762447631.jpg",
+    "english": "Tuna with mustard."
+  },
+  {
+    "id": "390",
+    "cat": 3,
+    "ar": "ساندوتش دجاج بيستو",
+    "en": "Chicken Pesto Sandwich",
+    "desc": "ساندويتش دجاج بيستو مع صدر دجاج مشوي، بيستو الريحان الطازج، الطماطم المجففة،  يقدم على خبز الحبوب لتجربة طعام فاخرة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762447748.jpg",
+    "english": "Grilled chicken breast with basil pesto."
+  },
+  {
+    "id": "391",
+    "cat": 3,
+    "ar": "بريتزل تركي وجبنة",
+    "en": "Pretzel Turkey Cheese",
+    "desc": "بريتزل ساخن بالجبنة وشرائح الديك الرومي.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/1762454371.png",
+    "english": "A warm pretzel with turkey and cheese."
+  },
+  {
+    "id": "392",
+    "cat": 3,
+    "ar": "بريتزل سبانخ وجبنة",
+    "en": "Spinach & Cheese Pretzel",
+    "desc": "بريتزل بالسبانخ والجبنة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762454562.png",
+    "english": "A pretzel filled with spinach and cheese."
+  },
+  {
+    "id": "108",
+    "cat": 3,
+    "ar": "دونات شوكولاتة",
+    "en": "Chocolate Donut",
+    "desc": "دونات لذيذة مغطاة بطبقة غنية من الشوكولاتة، مثالية لمحبي الشوكولاتة",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762454207.jpg",
+    "english": "A donut with a chocolate coating."
+  },
+  {
+    "id": "393",
+    "cat": 3,
+    "ar": "كيكة جزر",
+    "en": "Carrot Cake",
+    "desc": "كعكة هشة ولذيذة مصنوعة من الجزر المبشور الطازج، دافئة، ومغطاة بكريمة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762616585.jpg",
+    "english": "Soft cake with freshly grated carrots."
+  },
+  {
+    "id": "394",
+    "cat": 3,
+    "ar": "كيك شوكولاتة كرانشي",
+    "en": "Crunchy Chocolate",
+    "desc": "حلوى شوكولاتة غنية مع قوام مقرمش، تجمع بين طبقات من الشوكولاتة الغنية والعناصر المقرمشة للحصول على قرمشة لذيذة في كل لقمة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762616674.jpg",
+    "english": "A layered chocolate cake with a crunchy texture."
+  },
+  {
+    "id": "395",
+    "cat": 3,
+    "ar": "كيكة عسل",
+    "en": "Honey Cake",
+    "desc": "كعكة غنية محلاة بالعسل الطبيعي، مغطاة بطبقات من كريمة الزينة، ومرشوشة بالعسل للحصول على حلوى لذيذة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762616833.jpg",
+    "english": "A honey cake with layers of cream."
+  },
+  {
+    "id": "397",
+    "cat": 3,
+    "ar": "فتوتشيني كريب",
+    "en": "Fettuccine Crepe",
+    "desc": "كريب رقيق مملوء بكريب الشوكولاتة المقطعة على شكل معكرونة مع صلصة الشوكولاتة البيضاء والداكنة، مما يوفر تجربة شوكولاتة ناعمة ومتسامحة مع كل قضمة.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1762684976.jpg",
+    "english": "Thin chocolate crêpe ribbons."
+  },
+  {
+    "id": "403",
+    "cat": 3,
+    "ar": "اعواد كرواسون",
+    "en": "Croissant Sticks",
+    "desc": "رقائق الكرواسون المقرمشة وحشوة كيت كات",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/1763107983.png",
+    "english": "Crisp croissant sticks with a KitKat filling."
+  },
+  {
+    "id": "406",
+    "cat": 3,
+    "ar": "كوكيز محشو بكريمة البندق",
+    "en": "Cookie with Hazelnut Cream",
+    "desc": "كوكيز مقرمش ومحضر بعناية، محشو بكريمة البندق الناعمة لتقديم تجربة غنية ولذيذة",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769756183.png",
+    "english": "A cookie with a smooth hazelnut cream filling."
+  },
+  {
+    "id": "407",
+    "cat": 3,
+    "ar": "كيك بكريمة البندق",
+    "en": "Cake with Hazelnut Cream",
+    "desc": "كيكة هشة وطرية محشوة بكريمة البندق الغنية، تجمع بين الحلاوة المثالية ونكهة البندق المميزة",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769756382.png",
+    "english": "Soft cake filled with hazelnut cream."
+  },
+  {
+    "id": "405",
+    "cat": 3,
+    "ar": "بودينج بكريمة البندق",
+    "en": "Pudding with Hazelnut Cream",
+    "desc": "بودينج ناعم وقوام مخملي، مغطى بطبقة غنية من كريمة البندق الفاخرة لتجربة مليئة بالدلال.",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769756012.png",
+    "english": "A silky pudding topped with hazelnut cream."
+  },
+  {
+    "id": "410",
+    "cat": 3,
+    "ar": "شوكولاتة داكنة",
+    "en": "Dark Chocolate",
+    "desc": "لوح شوكولاتة داكنة غني ومكثف بقوام ناعم ونكهة كاكاو عميقة وقوية",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769756884.png",
+    "english": "Smooth, intense dark chocolate."
+  },
+  {
+    "id": "409",
+    "cat": 3,
+    "ar": "شوكولاتة فليك",
+    "en": "Choco Flake",
+    "desc": "لوح شوكولاتة ناعمة محشوة برقائق خفيفة تمنح قوامًا هوائيًا وتجربة تذوب في الفم",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769756690.png",
+    "english": "Chocolate with light, delicate flakes."
+  },
+  {
+    "id": "411",
+    "cat": 3,
+    "ar": "شوكولاتة بالويفر",
+    "en": "Chocolate with Wafer",
+    "desc": "لوح شوكولاتة لذيذ بطبقات ويفر خفيفة ومقرمشة مغطاة بشوكولاتة ناعمة لقرمشة متوازنة وطعم غني",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769757034.png",
+    "english": "Crispy layers of wafer coated in chocolate."
+  },
+  {
+    "id": "408",
+    "cat": 3,
+    "ar": "شوكولاتة بالحليب",
+    "en": "Milk Chocolate",
+    "desc": "لوح شوكولاتة بالحليب بقوام مخملي ونكهة حلوة غنية",
+    "source": "https://barns.com.sa/public/assets/manage_store/images/product/additional/1769756562.png",
+    "english": "Smooth milk chocolate."
+  }
+]
